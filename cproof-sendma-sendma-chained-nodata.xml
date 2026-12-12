@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+Date			Author					Comments
+2020-09-01 mark.worden@teledyne.com     New SFMC Dock Server script similar to the sfmc-g3s.xml except that it uses -num=3 in zmodem sends.
+2022-06-10	cordielyn.goodrich@teledyne.com	Changed to have receive file happen first
+2026-12-04	jklymak	Based on sfmc-g3s-num=3 receiveFirst_comp.xml. After the data pull and Ctrl-W, sends dockzr, Ctrl-F, dockszr before the Ctrl-R resume, so files can be queued based on where the glider surfaced.
+2026-12-05	jklymak	No-data version of cproof-sendma-getdata-sendma-chained.xml: the slow "s *.sbd ..." data upload is removed.
+				Sequence is dockzr, Ctrl-F, dockszr, Ctrl-W (devices list printout provides the delay), dockzr, Ctrl-F, dockszr, Ctrl-R.
+2026-12-04	jklymak	Chained "not found" replies: the next command is sent immediately instead of waiting
+				for the next surface dialog (~60 s, printout_cycle_time). Added 10 min timeout to waitForDisconnect.
+-->
+
+<gliderScript>
+	<!-- The start state of the script.  It attempts to send an initial any mission files to the glider.
+	-->
+	<initialState name="initialDockzr">
+		<transitions>
+			<transition matchExpression="" toState="verifyInitialDockzr">
+				<action type="glider" command="dockzr -archive *">
+				</action>
+			</transition>
+		</transitions>
+	</initialState>
+
+
+	<!-- This state verifies that the "dockzr" command was received by the glider.
+	-->
+	<state name="verifyInitialDockzr">
+		<transitions>
+			<!-- If the file was not found, resume the mission.
+			-->
+			<transition matchExpression="not found" toState="initialDockszr">
+			</transition>
+			<!-- If the transfer was successful, go send the reload ma command.
+			-->
+			<transition matchExpression="Done!" toState="initialDockszr">
+			</transition>
+			<!-- If messages above are not seen within 1 minute, go to the sendzrma state
+			-->
+			<transition timeout="1" toState="initialDockszr">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state attempts to send an initial any science related mission files to the glider.
+	-->
+	<state name="initialDockszr">
+		<transitions>
+			<!-- When a surface dialog is seen, send the "s" command and then verify its receipt
+			by the glider.
+			-->
+			<transition matchExpression="" toState="verifyInitialDockszr">
+				<action type="glider" command="dockszr -archive *">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state verifies that the "dockzr" command was received by the glider.
+	-->
+	<state name="verifyInitialDockszr">
+		<transitions>
+			<!-- If the file was not found, resume the mission.
+			-->
+			<transition matchExpression="not found" toState="sendzrma">
+			</transition>
+			<!-- If the transfer was successful, go send the reload ma command.
+			-->
+			<transition matchExpression="Done!" toState="sendzrma">
+			</transition>
+			<transition matchExpression="GliderDos" toState="sendzrma">
+			</transition>
+			<!-- If messages above are not seen within 10 minutes, go to the sendzrma state
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+	<!-- start dockzr insert section.
+	-->
+
+	<!-- This state attempts to send a file to the glider using the "!zr" command.
+	-->
+	<state name="sendzrma">
+		<transitions>
+			<!-- If a surface dialog is seen, assume the glider is ready to receive a command and
+			send the "!zr" command.  Go verify it was received.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyzrma">
+				<action type="glider" command="!dockzr -archive *">
+				</action>
+			</transition>
+			<!-- If no surface dialog is seen for 10 minutes, assume the glider has dove and will
+			not reconnect to the dockserver until the next surfacing.  To be ready for that next surfacing,
+			go to the initial state of this script.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state verifies that the "!zr" command was received by the glider.
+	-->
+	<state name="verifyzrma">
+		<transitions>
+			<!-- If a surface dialog is seen after the "!zr" command is sent, comsume it by matching
+			it and remaining in this state.  Due to timing over Iridium, more than one surface dialog may
+			be seen between sending the glider a command and seeing that command's echo.
+			While perhaps not absolutely necessary to this script, this transition helps
+			keep the script in sync with what's happening on the glider as indicated by its console output.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyzrma">
+			</transition>
+			<!-- If the "!zr" command fails to verify - i.e., an echo of the sent command is not seen by the
+			dockserver within a specified time (~ 20 sec), then attempt to resend the command.
+			-->
+			<transition matchExpression="xxx command verify fail xxx" toState="sendzrma">
+			</transition>
+			<!-- If the command echo is seen, go wait for the zModem transfer to complete.
+			-->
+			<transition matchExpression="!zr" toState="waitForzrma">
+			</transition>
+			<!-- If the file was not found, resume the mission.
+			-->
+			<transition matchExpression="not found" toState="sendszrNow">
+			</transition>
+			<!-- If the glider connection is dropped, attempt to resend the command when the next surface
+			dialog is seen.
+			-->
+			<transition matchExpression="Connection Event: Carrier Detect lost." toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state looks for indications of zModem transfer success or failure.  Note that adding a timeout
+	transition out of this state is dangerous since the time required for a zModem transfer is unknown and
+	highly variable.
+	-->
+	<state name="waitForzrma">
+		<transitions>
+			<!-- If a surface dialog is seen, assume the "!zr" command was missed by the glider or that
+			the glider connection dropped (possibly cancelling the transfer) and it called back - either on
+			the next surfacing or the same surfacing.  Resend the command and attempt to verify it was received.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyzrma">
+				<action type="glider" command="!dockzr -archive *">
+				</action>
+			</transition>
+			<!-- If the transfer was successful, go send the reload ma command.
+			-->
+			<transition matchExpression="Done!" toState="sendReloadma">
+			</transition>
+			<!-- If the transfer explicitly failed, assume it would repeatedly fail.  So do not resend and
+			go send the next command.
+			-->
+			<transition matchExpression="FAILED: zr" toState="sendszr">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state send a Ctrl-F to cause the glider to reread mafiles.
+	-->
+	<state name="sendReloadma">
+		<transitions>
+			<!-- If a surface dialog is seen, assume the glider is ready to receive a command and send
+			the Ctrl-F.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForReloadma">
+				<action type="glider" command="Ctrl-F">
+				</action>
+			</transition>
+			<!-- If no indication of success or failure is seen within 10 minutes, assume the glider dove.  Go
+			to the script's first state in preparation for the next surfacing.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state looks for indications of Ctrl-F success or failure.
+	-->
+	<state name="waitForReloadma">
+		<transitions>
+			<!-- If the Ctrl-F command failed to verify - i.e., the dockserver did not see an echo of
+			the command within ~20 sec of sending it, then attempt to resend it.
+			-->
+			<transition matchExpression="xxx command verify fail xxx" toState="sendReloadma">
+			</transition>
+			<!-- Once the Ctrl-F is confirmed, go send a Ctrl-R to resume the mission.
+			-->
+			<transition matchExpression="MAFILES will be re-read" toState="sendszr">
+			</transition>
+			<!-- If no indication of success or failure is seen within 10 minutes, assume the glider dove.  Go
+			to the script's first state in preparation for the next surfacing.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+			<!-- If a surface dialog is seen after sending the Ctrl-F but before an indication of its success, assume
+			the command was missed by the glider.  Resend it and wait for success or failure.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForReloadma">
+				<action type="glider" command="Ctrl-F">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state attempts to send a file to the glider using the "!szr" command.
+	-->
+	<state name="sendszr">
+		<transitions>
+			<!-- If a surface dialog is seen, assume the glider is ready to receive a command and
+			send the "!zr" command.  Go verify it was received.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyszr">
+				<action type="glider" command="!dockszr -archive *">
+				</action>
+			</transition>
+			<!-- If no surface dialog is seen for 10 minutes, assume the glider has dove and will
+			not reconnect to the dockserver until the next surfacing.  To be ready for that next surfacing,
+			go to the initial state of this script.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state verifies that the "!szr" command was received by the glider.
+	-->
+	<state name="verifyszr">
+		<transitions>
+			<!-- If a surface dialog is seen after the "!szr" command is sent, comsume it by matching
+			it and remaining in this state.  Due to timing over Iridium, more than one surface dialog may
+			be seen between sending the glider a command and seeing that command's echo.
+			While perhaps not absolutely necessary to this script, this transition helps
+			keep the script in sync with what's happening on the glider as indicated by its console output.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyszr">
+			</transition>
+			<!-- If the "!zr" command fails to verify - i.e., an echo of the sent command is not seen by the
+			dockserver within a specified time (~ 20 sec), then attempt to resend the command.
+			-->
+			<transition matchExpression="xxx command verify fail xxx" toState="sendszr">
+			</transition>
+			<!-- If the command echo is seen, go wait for the zModem transfer to complete.
+			-->
+			<transition matchExpression="!szr" toState="waitForszr">
+			</transition>
+			<!-- If the file was not found, resume the mission.
+			-->
+			<transition matchExpression="not found" toState="sendCtrlWNow">
+			</transition>
+			<!-- If the glider connection is dropped, attempt to resend the command when the next surface
+			dialog is seen.
+			-->
+			<transition matchExpression="Connection Event: Carrier Detect lost." toState="sendszr">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state looks for indications of science zModem transfer success or failure.  Note that adding a
+	timeout transition out of this state is dangerous since the time required for a zModem transfer is unknown
+	and highly variable.
+	-->
+	<state name="waitForszr">
+		<transitions>
+			<!-- If a surface dialog is seen, assume the "!szr" command was missed by the glider or that
+			the glider connection dropped (possibly cancelling the transfer) and it called back - either on
+			the next surfacing or the same surfacing.  Resend the command and attempt to verify it was received.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyszr">
+				<action type="glider" command="!dockszr -archive *">
+				</action>
+			</transition>
+			<!-- If the transfer was successful, go send the reload ma command.
+			-->
+			<transition matchExpression="Done!" toState="sendCtrlW">
+			</transition>
+			<!-- If the transfer explicitly failed, assume it would repeatedly fail.  So do not resend and
+			go send the next command.
+			-->
+			<transition matchExpression="FAILED: szr" toState="sendCtrlW">
+			</transition>
+			<transition matchExpression="science is NOT running" toState="sendCtrlW">
+			</transition>
+		</transitions>
+	</state>
+
+	<!-- End dockzr insert section.
+	-->
+
+
+<!-- This state verifies that the "s" command was received by the glider.
+	-->
+<!--	This state looks for indications of zModem transfer success or failure.  Note that adding a timeout
+			transition out of this state is dangerous since the time required for a zModem transfer is unknown and
+			highly variable.
+			-->
+<!-- This state looks for indications of zModem transfer success or failure for new type glider side transfer.
+	Note that adding a timeout transition out of this state is dangerous since the time required for a zModem
+	transfer is unknown and highly variable.
+	-->
+<!-- This state looks for indications of zModem transfer success or failure for old type glider-only transfer.
+	Note that adding a timeout transition out of this state is dangerous since the time required for a zModem
+	transfer is unknown and highly variable.
+	-->
+<!-- This state looks for indications of Ctrl-W success or failure.
+	-->
+	<state name="sendCtrlW">
+		<transitions>
+			<!-- If a surface dialog is seen after sending the Ctrl-W but before an indication of its success, assume
+			the command was missed by the glider.  Resend it and wait for success or failure.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForDevicesListStart">
+				<action type="glider" command="Ctrl-W">
+				</action>
+			</transition>
+			<!-- If no indication of success or failure is seen within 10 minutes, assume the glider dove.  Go
+			to the script's first state in preparation for the next surfacing.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state waits to see the devices list print out and then submits a Ctrl-R to resume.
+	-->
+	<state name="waitForDevicesListStart">
+		<transitions>
+			<!-- If devices list is seen, assume the glider is ready to receive a command and send
+			the Ctrl-R.
+			-->
+			<transition matchExpression="name in ALLCAPS means CRITICAL device" toState="waitForDevicesListEnd">
+			</transition>
+			<!-- If no surface dialog is seen for 10 minutes, assume the glider dove and go to the
+			start of the script in preparation for the next surfacing.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state waits to see the devices list print out and then submits a Ctrl-R to resume.
+	-->
+	<state name="waitForDevicesListEnd">
+		<transitions>
+			<!-- If devices list is seen, assume the glider is ready to receive a command and send
+			the Ctrl-R.
+			-->
+			<transition matchExpression="devices:" toState="sendzrPreResume">
+			</transition>
+			<!-- If no surface dialog is seen for 10 minutes, assume the glider dove and go to the
+			start of the script in preparation for the next surfacing.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state send a Ctrl-R to cause the glider to resume its mission.
+	-->
+	<state name="sendResume">
+		<transitions>
+			<!-- If a surface dialog is seen, assume the glider is ready to receive a command and send
+			the Ctrl-R.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForResume">
+				<action type="glider" command="Ctrl-R">
+				</action>
+			</transition>
+			<!-- If no surface dialog is seen for 10 minutes, assume the glider dove and go to the
+			start of the script in preparation for the next surfacing.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- This state looks for indications of Ctrl-R success or failure.
+	-->
+	<state name="waitForResume">
+		<transitions>
+			<!-- If the Ctrl-R command failed to verify - i.e., the dockserver did not see an echo of
+			the command within ~20 sec of sending it, then attempt to resend it.
+			-->
+			<transition matchExpression="xxx command verify fail xxx" toState="sendResume">
+			</transition>
+			<!-- Once the Ctrl-R is confirmed, go wait for the glider to disconnect - i.e., Iridium hangup
+			-->
+			<transition matchExpression="RESUMING MISSION" toState="waitForDisconnect">
+			</transition>
+			<!-- If no indication of success or failure is seen within 10 minutes, assume the glider dove.  Go
+			to the script's first state in preparation for the next surfacing.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+			<!-- If a surface dialog is seen after sending the Ctrl-R but before an indication of its success, assume
+			the command was missed by the glider.  Resend it and wait for success or failure.
+			-->
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForResume">
+				<action type="glider" command="Ctrl-R">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+
+	<!-- This state waits for the glider to disconnect and then goes to the script's first state in preparation for the
+	glider's next surfacing.  The text "Connection Event: Carrier Detect lost." is always the last text seen when a
+	glider disconnects.  Since this state matches that text before going to the script's first state, the glider's console
+	output as seen by the script is cleared before looping back to the first state.  This helps prevent some spurious
+	glider output to cause a premature zModem transfer - premature in the sense that the glider has not yet dove
+	and later resurfaced.
+	-->
+	<state name="waitForDisconnect">
+		<transitions>
+			<!-- To help keep the script in sync with the glider's dialog, wait until the glider hangs up before
+			looping back to the start of this script.  Helps insure that any spurious glider dialog that is received
+			before the glider hangs up does not cause a premature transition out of this script's start state.
+			-->
+			<transition matchExpression="Connection Event: Carrier Detect lost." toState="sendzrma">
+			</transition>
+			<!-- In case the carrier-lost text is never seen, go back to the start so the next call is handled.
+			-->
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+
+	<!-- Before resuming, repeat the dockzr, Ctrl-F, dockszr sequence so files can be queued based on
+	where the glider surfaced.  Then send Ctrl-R (sendResume).
+	-->
+	<state name="sendzrPreResume">
+		<transitions>
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyzrPreResume">
+				<action type="glider" command="!dockzr -archive *">
+				</action>
+			</transition>
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="verifyzrPreResume">
+		<transitions>
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyzrPreResume">
+			</transition>
+			<transition matchExpression="xxx command verify fail xxx" toState="sendzrPreResume">
+			</transition>
+			<transition matchExpression="!zr" toState="waitForzrPreResume">
+			</transition>
+			<transition matchExpression="not found" toState="sendszrPreResumeNow">
+			</transition>
+			<transition matchExpression="Connection Event: Carrier Detect lost." toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="waitForzrPreResume">
+		<transitions>
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyzrPreResume">
+				<action type="glider" command="!dockzr -archive *">
+				</action>
+			</transition>
+			<transition matchExpression="Done!" toState="sendReloadPreResume">
+			</transition>
+			<transition matchExpression="FAILED: zr" toState="sendszrPreResume">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="sendReloadPreResume">
+		<transitions>
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForReloadPreResume">
+				<action type="glider" command="Ctrl-F">
+				</action>
+			</transition>
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="waitForReloadPreResume">
+		<transitions>
+			<transition matchExpression="xxx command verify fail xxx" toState="sendReloadPreResume">
+			</transition>
+			<transition matchExpression="MAFILES will be re-read" toState="sendszrPreResume">
+			</transition>
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForReloadPreResume">
+				<action type="glider" command="Ctrl-F">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="sendszrPreResume">
+		<transitions>
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyszrPreResume">
+				<action type="glider" command="!dockszr -archive *">
+				</action>
+			</transition>
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="verifyszrPreResume">
+		<transitions>
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyszrPreResume">
+			</transition>
+			<transition matchExpression="xxx command verify fail xxx" toState="sendszrPreResume">
+			</transition>
+			<transition matchExpression="!szr" toState="waitForszrPreResume">
+			</transition>
+			<transition matchExpression="not found" toState="sendResumeNow">
+			</transition>
+			<transition matchExpression="Connection Event: Carrier Detect lost." toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="waitForszrPreResume">
+		<transitions>
+			<transition matchExpression="Hit Control-R to RESUME" toState="verifyszrPreResume">
+				<action type="glider" command="!dockszr -archive *">
+				</action>
+			</transition>
+			<transition matchExpression="Done!" toState="sendResume">
+			</transition>
+			<transition matchExpression="FAILED: szr" toState="sendResume">
+			</transition>
+			<transition matchExpression="science is NOT running" toState="sendResume">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<!-- "Now" states: entered right after a "not found" reply from the dockserver.  Nothing was sent to
+	the glider and it is still at the end of its surface dialog, so send the next command immediately
+	(empty matchExpression matches the next text seen) rather than waiting ~60 s for the next
+	"Hit Control-R to RESUME".
+	-->
+	<state name="sendszrNow">
+		<transitions>
+			<transition matchExpression="" toState="verifyszr">
+				<action type="glider" command="!dockszr -archive *">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+<state name="sendszrPreResumeNow">
+		<transitions>
+			<transition matchExpression="" toState="verifyszrPreResume">
+				<action type="glider" command="!dockszr -archive *">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="sendCtrlWNow">
+		<transitions>
+			<transition matchExpression="" toState="waitForDevicesListStart">
+				<action type="glider" command="Ctrl-W">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="sendResumeNow">
+		<transitions>
+			<transition matchExpression="" toState="waitForResume">
+				<action type="glider" command="Ctrl-R">
+				</action>
+			</transition>
+		</transitions>
+	</state>
+
+
+	<finalState name="final">
+	</finalState>
+</gliderScript>
+

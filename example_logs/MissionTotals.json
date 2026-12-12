@@ -1,0 +1,9 @@
+{
+  "nprofiles": 977,
+  "source_nc": "dfo-hal1002/dfo-hal1002-20261103/L0-timeseries/dfo-hal1002-20261103_adjusted.nc",
+  "source_nc_mtime": 1796387534.479048,
+  "t0": "2026-10-28T21:03:10.642999808",
+  "tf": "2026-12-04T12:21:38.006000128",
+  "totalkm": 866.565327880615,
+  "totaltime_days": 36.0
+}

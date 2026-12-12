@@ -1,0 +1,147 @@
+<gliderScript>
+
+
+<!--
+ 	2016/7/20	dkaragon@marine		no more fast development, calling it fast script now	
+	
+	2020/4/10   joseph.gradone@teledyne		Edited Rutgers's fast script to dockzr, ctrl-F, then ctrl-R for NOVA GS deployments
+	
+	2020/9/21   nbronikowski@mun.ca 	Modified for MUN LabSea deployments
+	-->
+	
+<!--Changed to GPS Location trigger instead of surface menu because the glider would call in and do nothing initially.
+	This was to make use of some dead time. -->
+	<initialState  name="sendzrma">
+		<transitions>
+			<transition matchExpression="GPS Location:" toState="verifyzrma">
+				<action type="glider" command="!dockzr *.*">
+				</action>
+			</transition>
+		</transitions>
+	</initialState>
+	
+	<state name="verifyzrma">
+		<transitions>
+			<!-- If command fails, go back and retry -->
+			<transition matchExpression="xxx command verify fail xxx" toState="sendzrma">
+			</transition>
+			<!-- Go wait for transfer to complete -->
+			<transition matchExpression="Starting zModem transfer" toState="waitForzrma">
+			</transition>
+			<!-- Nothing to send, move on to file transfer; send a carriage return to check if we are in gliderdos -->
+			<transition matchExpression="not found" toState="sendResume">
+			</transition>
+			<!-- Connection dropped, go back and retry -->
+			<transition matchExpression="Connection Event: Carrier Detect lost." toState="sendzrma">
+			</transition>
+			<!-- This one is tricky: Hit Control R trigger was tripping immediately.  Changed to GPS so that this means it will wait 1 'cycle' before jumping back into the state that triggered it.  ie: sendzrma
+			UPDATE 7/15/2015 - this caused ru28 to go back to sending MA after it had already sent it, ie: zr command went through AFTER GPS came across, thus this put it back to dockzr state with no file to send
+			<transition matchExpression="GPS Location:" toState="sendzrma">
+			</transition>
+			-->
+			<transition timeout="2" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+	
+	<state name="waitForzrma">
+		<transitions>
+			<!-- Something wrong if seeing surface dialogs, start over -->
+			<transition matchExpression="Hit Control-R to RESUME" toState="sendzrma">
+			</transition>
+			<!-- Successfull transfer!  No reason to wait, re-read MA files! -->
+			<transition matchExpression="Done!" toState="waitForReloadma">
+			</transition>
+			<!-- Move to file transfer if failure -->
+			<transition matchExpression="FAILED: zr" toState="sendResume">
+			</transition>
+			<transition timeout="5" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+	<state name="waitForReloadma">
+		<transitions>
+			<!-- Command failed, go back to this state, and if glider seems to still be in surface dialog loop, re-issue command -->
+			<transition matchExpression="xxx command verify fail xxx" toState="waitForReloadma">
+			</transition>
+			<!-- Success -->
+			<transition matchExpression="MAFILES will be re-read" toState="sendResume">
+			</transition>
+			<!-- As soon as dialog is seen again (after Done!) initiate the ctrl F -->
+			<transition matchExpression="Hit Control-F to" toState="waitForReloadma">
+				<action type="glider" command="Ctrl-F">
+				</action>
+			</transition>
+			<transition timeout="5" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+	<state name="waitForTransfer">
+		<transitions>
+			<!-- If we are here, we already attempted to transfer once and failed, we should try next surfacing -->
+			<transition matchExpression="Hit Control-R to RESUME" toState="sendResume">
+			</transition>
+			<!-- File transfer success, report and dive -->
+			<transition matchExpression="GLD: SUCCESS" toState="sendResume">
+			</transition>
+			<!-- No files to send, this shouldn't happen, but go dive -->
+			<transition matchExpression="NO TRANSMISSION" toState="sendResume">
+			</transition>
+			<!-- Something wrong, dive for safety -->
+			<transition matchExpression="Error sending files" toState="sendResume">
+			</transition>
+			<!-- Something wrong, dive for safety -->
+			<transition matchExpression="GPS Location:" toState="sendResume">
+			</transition>
+			<!-- IMPORTANT - If this times out, we took xx min to transfer, go dive if this happens -->
+			<transition timeout="80" toState="sendResume">
+			</transition>
+		</transitions>
+	</state>
+
+
+	<state name="sendResume">
+		<transitions>
+			<transition matchExpression="xxx command verify fail xxx" toState="sendResume">
+			</transition>
+			<!-- Ready to dive, but send report first! -->
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForResume">
+				<action type="glider" command="Ctrl-R">
+				</action>
+			</transition>
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+	<state name="waitForResume">
+		<transitions>
+			<transition matchExpression="xxx command verify fail xxx" toState="sendResume">
+			</transition>
+			<!-- Sucess -->
+			<transition matchExpression="RESUMING MISSION" toState="waitForDisconnect">
+			</transition>
+			<!-- Something wrong, just dive -->
+			<transition matchExpression="Hit Control-R to RESUME" toState="waitForResume">
+				<action type="glider" command="Ctrl-R">
+				</action>
+			</transition>
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+
+	<state name="waitForDisconnect">
+		<transitions>
+			<!-- Make sure glider actually hangs up -->
+			<transition matchExpression="Connection Event: Carrier Detect lost." toState="sendzrma">
+			</transition>
+			<transition timeout="10" toState="sendzrma">
+			</transition>
+		</transitions>
+	</state>
+	<finalState name="final">
+	</finalState>
+</gliderScript>

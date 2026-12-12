@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+	Date			Author					Comments
+	Feb-22-2006 	joshua.potesta@dofsubsea.com
+	-->
+
+<!--
+	Used during Gliderdos on the surface in drift mode.  For use with dockserver version 1.2 and up.
+	 -->
+
+<gliderScript>
+	<initialState name="Issue Control C">
+		<transitions>
+			<transition matchExpression="G" toState="Where Are You">
+				<action type="glider" command="Ctrl-C">
+				</action>
+			</transition>
+		</transitions>
+	</initialState>
+
+	  <state name="Where Are You">
+    <transitions>
+      <transition matchExpression="G" toState="Issue Control C">
+        <action type="glider" command="where">
+        </action>
+      </transition>
+
+    </transitions>
+  </state>
+
+	<finalState name="final">
+	</finalState>
+</gliderScript>

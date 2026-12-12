@@ -1,0 +1,476 @@
+Connection Event: Carrier Detect found. 17577    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Wed Nov  4 00:53:22 2026 MT:   17577
+DR  Location:  4852.941 N -12512.109 E measured     41.585 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4853.106 N -12511.749 E measured    137.744 secs ago
+GPS Location:  4852.940 N -12512.109 E measured      43.22 secs ago
+   sensor:c_autoballast_state(enum)=2             213.661 secs ago
+   sensor:c_climb_bpump(X)=387.5                  209.637 secs ago
+   sensor:c_dive_bpump(X)=-412.5                  209.641 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4851.5                    4538.4 secs ago
+   sensor:c_wpt_lon(lon)=-12515.3                  4538.4 secs ago
+   sensor:m_battery(volts)=16.3853435297849        48.713 secs ago
+   sensor:m_bms_aft_current(amp)=0.106874            3.93 secs ago
+   sensor:m_bms_ebay_current(amp)=0.087812          3.962 secs ago
+   sensor:m_bms_pitch_current(amp)=0.094376         3.994 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=3.364996          3.85 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=3.952496        3.853 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023        4.081 secs ago
+   sensor:m_iridium_attempt_num(nodim)=1           37.104 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5       24.087 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49813797313797       40.688 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5       40.653 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5       40.617 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=98.6825013333333        3.882 secs ago
+   sensor:m_tot_num_inflections(nodim)=19169      205.785 secs ago
+   sensor:m_vacuum(inHg)=9.48521128205129           44.77 secs ago
+   sensor:m_water_vx(m/s)=0.001959280212329       105.709 secs ago
+   sensor:m_water_vy(m/s)=0.004019379971093       105.712 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+ 17577    No login script found for processing.
+
+
+
+
+Glider hal_1002 at surface.
+Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+MissionName:south.mi MissionNum:hal_1002-2026-306-4-16 (0352.0016)
+Vehicle Name: hal_1002
+Curr Time: Wed Nov  4 00:53:42 2026 MT:   17597
+DR  Location:  4852.941 N -12512.109 E measured     61.082 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4853.106 N -12511.749 E measured     157.24 secs ago
+GPS Location:  4852.940 N -12512.109 E measured     62.716 secs ago
+   sensor:c_autoballast_state(enum)=2             233.157 secs ago
+   sensor:c_climb_bpump(X)=387.5                  229.133 secs ago
+   sensor:c_dive_bpump(X)=-412.5                  229.137 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4851.5                   4557.89 secs ago
+   sensor:c_wpt_lon(lon)=-12515.3                  4557.9 secs ago
+   sensor:m_battery(volts)=16.3837596041568         7.195 secs ago
+   sensor:m_bms_aft_current(amp)=0.183436           3.413 secs ago
+   sensor:m_bms_ebay_current(amp)=0.111562          3.444 secs ago
+   sensor:m_bms_pitch_current(amp)=0.142188         3.476 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=3.367492         3.332 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=3.954992        3.336 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023        7.573 secs ago
+   sensor:m_iridium_attempt_num(nodim)=1             56.6 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5       43.584 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49813797313797       60.185 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5       60.149 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5       60.113 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=98.6816693333333        3.364 secs ago
+   sensor:m_tot_num_inflections(nodim)=19169      225.281 secs ago
+   sensor:m_vacuum(inHg)=9.48521128205129          64.266 secs ago
+   sensor:m_water_vx(m/s)=0.001959280212329       125.205 secs ago
+   sensor:m_water_vy(m/s)=0.004019379971093       125.209 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+devices:(t/m/s) errs:   0/   0/   0 warn:   1/   1/   0 odd:  70/  10/   1
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+   Hit Control-R to RESUME the mission, i.e. dive!
+   Hit Control-C to END    the mission, i.e. GliderDos
+   Hit Control-E to extend surface time by 5 minutes.
+   Hit Control-W to get device warning reports.
+   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>]
+<dockserver command="!dockzr -archive *">
+not found>*<
+[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+  [-d <path1>] <file11> <file12> ... <file1N>
+  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+</dockserver>
+ [filespec ...] to send log files
+   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+   Hit Control-T to consci to science computer when comms ready:
+                                               ... communications ready for consci.
+
+Water Velocity Calculations waiting for final gps fix(ideally -29 secs)
+Waypoint: (4851.5000,-12515.3000) Range: 4727m, Bearing: 220deg, Age: 4:52h:m
+Time until diving is: 235 secs
+
+
+
+
+Glider hal_1002 at surface.
+Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+MissionName:south.mi MissionNum:hal_1002-2026-306-4-16 (0352.0016)
+Vehicle Name: hal_1002
+Curr Time: Wed Nov  4 00:54:45 2026 MT:   17660
+DR  Location:  4852.941 N -12512.109 E measured    124.665 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4853.106 N -12511.749 E measured    220.823 secs ago
+GPS Location:  4852.940 N -12512.109 E measured    126.299 secs ago
+   sensor:c_autoballast_state(enum)=2              296.74 secs ago
+   sensor:c_climb_bpump(X)=387.5                  292.716 secs ago
+   sensor:c_dive_bpump(X)=-412.5                   292.72 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4851.5                   4621.48 secs ago
+   sensor:c_wpt_lon(lon)=-12515.3                 4621.48 secs ago
+   sensor:m_battery(volts)=16.3838598342173         7.187 secs ago
+   sensor:m_bms_aft_current(amp)=0.12               3.424 secs ago
+   sensor:m_bms_ebay_current(amp)=0.070938          3.456 secs ago
+   sensor:m_bms_pitch_current(amp)=0.096564         3.488 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=3.373724         3.344 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=3.961224        3.348 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023        3.574 secs ago
+   sensor:m_iridium_attempt_num(nodim)=1          120.183 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5      107.167 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.4984126984127       62.559 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5       62.523 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5       62.487 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=98.679592        3.376 secs ago
+   sensor:m_tot_num_inflections(nodim)=19169      288.864 secs ago
+   sensor:m_vacuum(inHg)=9.91237641025641           3.243 secs ago
+   sensor:m_water_vx(m/s)=0.001959280212329       188.787 secs ago
+   sensor:m_water_vy(m/s)=0.004019379971093       188.791 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+devices:(t/m/s) errs:   0/   0/   0 warn:   1/   1/   0 odd:  70/  10/   1
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+   Hit Control-R to RESUME the mission, i.e. dive!
+   Hit Control-C to END    the mission, i.e. GliderDos
+   Hit Control-E to extend surface time by 5 minutes.
+   Hit Control-W to get device warning reports.
+   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+<dockserver command="!dockszr -archive *">
+not found>*<
+[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+  [-d <path1>] <file11> <file12> ... <file1N>
+  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+</dockserver>
+
+   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+   Hit Control-T to consci to science computer when comms ready:
+                                               ... communications ready for consci.
+
+Water Velocity Calculations waiting for final gps fix(ideally -93 secs)
+Waypoint: (4851.5000,-12515.3000) Range: 4727m, Bearing: 220deg, Age: 4:53h:m
+Time until diving is: 171 secs
+
+
+
+
+Glider hal_1002 at surface.
+Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+MissionName:south.mi MissionNum:hal_1002-2026-306-4-16 (0352.0016)
+Vehicle Name: hal_1002
+Curr Time: Wed Nov  4 00:55:45 2026 MT:   17720
+DR  Location:  4852.941 N -12512.109 E measured    184.729 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4853.106 N -12511.749 E measured    280.887 secs ago
+GPS Location:  4852.940 N -12512.109 E measured    186.363 secs ago
+   sensor:c_autoballast_state(enum)=2             356.804 secs ago
+   sensor:c_climb_bpump(X)=387.5                   352.78 secs ago
+   sensor:c_dive_bpump(X)=-412.5                  352.784 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4851.5                   4681.54 secs ago
+   sensor:c_wpt_lon(lon)=-12515.3                 4681.55 secs ago
+   sensor:m_battery(volts)=16.3844013233231         3.186 secs ago
+   sensor:m_bms_aft_current(amp)=0.095624           3.413 secs ago
+   sensor:m_bms_ebay_current(amp)=0.05875           3.445 secs ago
+   sensor:m_bms_pitch_current(amp)=0.08125          3.477 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=3.378724         3.333 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=3.966224        3.337 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1022        7.574 secs ago
+   sensor:m_iridium_attempt_num(nodim)=1          180.247 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5      167.231 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.4984126984127       59.032 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5       58.996 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        58.96 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=98.6779253333333        3.365 secs ago
+   sensor:m_tot_num_inflections(nodim)=19169      348.928 secs ago
+   sensor:m_vacuum(inHg)=9.91237641025641          63.307 secs ago
+   sensor:m_water_vx(m/s)=0.001959280212329       248.852 secs ago
+   sensor:m_water_vy(m/s)=0.004019379971093       248.856 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+devices:(t/m/s) errs:   0/   0/   0 warn:   1/   1/   0 odd:  70/  10/   1
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+   Hit Control-R to RESUME the mission, i.e. dive!
+   Hit Control-C to END    the mission, i.e. GliderDos
+   Hit Control-E to extend surface time by 5 minutes.
+   Hit Control-W to get device warning reports.
+   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+   Hit Control-T to consci to science computer when comms ready:
+                                               ... communications ready for consci.
+
+Water Velocity Calculations waiting for final gps fix(ideally -153 secs)
+Waypoint: (4851.5000,-12515.3000) Range: 4727m, Bearing: 220deg, Age: 4:54h:m
+Time until diving is: 111 secs
+s *.sbd *.tbd *.scd *.tcd -num=3
+
+--------------------------------
+ 17742 35 03520016.mcg LOG FILE CLOSED
+SCIENCE DATA LOGGING: science IS running
+CONSCI REQUESTED (using IRIDIUM as console)
+ASKING SCIENCE COMPUTER TO SWITCH TO COMMAND MODE via IRIDIUM
+SWITCHING TO SCIENCE COMMAND MODE over IRIDIUM
+Normal operation resumes when:
+    SciDos> QUIT              -or-
+    Lose CD (unplug freewave/hangup iridium) -or-
+    run longer than U_SCI_CMD_MAX_CONSCI_TIME(3600)s
+ 17751 38 Neutering the Freewave Console
+SCI: Implicitly limiting total transfer to 1800 secs, representing 180 KB total size
+SCI: Enumerating and selecting files
+About to send 3 files
+Prechecking is not necessary for this invocation
+START
+**B00000000000000
+Starting zModem transfer of 03520016.tcd to/from hal_1002 size is 2843
+Total Bytes sent/received: 1024
+Total Bytes sent/received: 2048
+Total Bytes sent/received: 2843
+zModem transfer DONE for file 03520016.tcd
+
+Starting zModem transfer of 03520015.tcd to/from hal_1002 size is 362
+Total Bytes sent/received: 362
+zModem transfer DONE for file 03520015.tcd
+
+Starting zModem transfer of 03520008.tcd to/from hal_1002 size is 376
+Total Bytes sent/received: 376
+zModem transfer DONE for file 03520008.tcd
+.*.*
+SCI: Sent 3 file(s):
+03520016.tcd  03520015.tcd  03520008.tcd
+SCI: SUCCESS
+ 17801 50 Freewave console restored
+REVERTING FROM SCIENCE COMMAND MODE
+SCIENCE COMMAND MODE TERMINATED because:
+   Science Program QUIT (cts lowered)
+ 17802    GLD: Enumerating and selecting files
+About to send 3 files
+Prechecking is not necessary for this invocation
+selected IRIDIUM
+ 17804    save_and_change_sensors()....
+          Changed u_use_ctd_depth_for_flying from 0 to 0
+          Changed c_science_on from 1 to 0
+ 17804    save_and_change_sensors()....
+          Changed c_science_printout from 0 to 0
+Waiting for motors idle
+START
+**B00000000000000
+Starting zModem transfer of 03520016.scd to/from hal_1002 size is 3108
+Total Bytes sent/received: 1024
+Total Bytes sent/received: 2048
+Total Bytes sent/received: 3072
+Total Bytes sent/received: 3108
+zModem transfer DONE for file 03520016.scd
+
+Starting zModem transfer of 03520015.scd to/from hal_1002 size is 529
+Total Bytes sent/received: 529
+zModem transfer DONE for file 03520015.scd
+
+Starting zModem transfer of 03520008.scd to/from hal_1002 size is 570
+Total Bytes sent/received: 570
+zModem transfer DONE for file 03520008.scd
+ 17879    restore_sensors()....
+          Restored u_use_ctd_depth_for_flying from 0 to 0
+          Restored c_science_on from 0 to 1
+ 17879    restore_sensors()....
+ 17879    restore_sensors()....
+          Restored c_science_printout from 0 to 0
+
+SHUFFLING FILES ...
+ 17880    GLD: Sent 3 file(s):
+03520016.scd  03520015.scd  03520008.scd
+GLD: SUCCESS
+Glider-Science software version match: 10.080000
+Science hardware version is 3.000000
+ 17883 51 SCI:PROGLET house_elf begin() called
+ 17883    SCI:   house_elf: Version 1.2
+ 17883    SCI:PROGLET rbrctd begin() called
+ 17883    SCI:PROGLET flbbcd begin() called
+ 17883    SCI:   flbbcd: Version 0.0
+ 17883    SCI:     flbbcd:  Will be sending following data to glider:
+ 17883    SCI:           sci_flbbcd_chlor_units(ug/l)
+ 17883    SCI:           sci_flbbcd_bb_units(nodim)
+ 17883    SCI:           sci_flbbcd_cdom_units(ppb)
+ 17883    SCI:           sci_flbbcd_chlor_sig(nodim)
+ 17883    SCI:           sci_flbbcd_bb_sig(nodim)
+ 17883    SCI:           sci_flbbcd_cdom_sig(nodim)
+ 17883    SCI:           sci_flbbcd_chlor_ref(nodim)
+ 17883    SCI:           sci_flbbcd_bb_ref(nodim)
+ 17883    SCI:           sci_flbbcd_cdom_ref(nodim)
+ 17883    SCI:           sci_flbbcd_therm(nodim)
+ 17883    SCI:           sci_flbbcd_timestamp(timestamp)
+ 17883    SCI:Bit(0) raise count is now 0.
+ 17883    SCI:Bit(0) raise count is now 0.
+ 17883    SCI:PROGLET oxy4 begin() called
+ 17883    SCI:   oxy4: Version 0.0
+ 17883    SCI:     oxy4:  Will be sending following data to glider:
+ 17883    SCI:           sci_oxy4_oxygen(um)
+ 17883    SCI:           sci_oxy4_saturation(%)
+ 17883    SCI:           sci_oxy4_temp(degc)
+ 17883    SCI:           sci_oxy4_calphase(deg)
+ 17883    SCI:           sci_oxy4_tcphase(deg)
+ 17883    SCI:           sci_oxy4_c1rph(deg)
+ 17883    SCI:           sci_oxy4_c2rph(deg)
+ 17883    SCI:           sci_oxy4_c1amp(mv)
+ 17883    SCI:           sci_oxy4_c2amp(mv)
+ 17883    SCI:           sci_oxy4_rawtemp(mv)
+ 17883    SCI:           sci_oxy4_timestamp(timestamp)
+ 17883    SCI:Bit(2) raise count is now 0.
+ 17883    SCI:Bit(2) raise count is now 0.
+ 17883    SCI:PROGLET house_elf start() called
+ 17883    SCI:       house_elf_run(): 0 error(s) in a row. (5 is fatal)
+ 17883    SCI:       house_elf_run(): 0 error(s) since house_elf_begin(). (50 is fatal)
+ 17896 53 03520017.mcg LOG FILE OPENED
+
+--------------------------------
+ 17896    behavior surface_4: SUBSTATE 7 ->7 : After data transmission, waiting for control-C to exit/resume
+
+
+
+
+Glider hal_1002 at surface.
+Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+MissionName:south.mi MissionNum:hal_1002-2026-306-4-17 (0352.0017)
+Vehicle Name: hal_1002
+Curr Time: Wed Nov  4 00:58:43 2026 MT:   17898
+DR  Location:  4852.941 N -12512.109 E measured    362.489 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4853.106 N -12511.749 E measured    458.647 secs ago
+GPS Location:  4852.940 N -12512.109 E measured    364.123 secs ago
+   sensor:c_autoballast_state(enum)=2             534.564 secs ago
+   sensor:c_climb_bpump(X)=387.5                   530.54 secs ago
+   sensor:c_dive_bpump(X)=-412.5                  530.544 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4851.5                    4859.3 secs ago
+   sensor:c_wpt_lon(lon)=-12515.3                 4859.31 secs ago
+   sensor:m_battery(volts)=16.3846952569248         0.326 secs ago
+   sensor:m_bms_aft_current(amp)=0.105              0.554 secs ago
+   sensor:m_bms_ebay_current(amp)=0.090312          0.585 secs ago
+   sensor:m_bms_pitch_current(amp)=0.119376         0.617 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=3.39374          0.473 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=3.98124        0.477 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1022        0.703 secs ago
+   sensor:m_iridium_attempt_num(nodim)=0          156.094 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5      344.991 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49774114774115        0.221 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5        0.185 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        0.149 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=98.67292        0.505 secs ago
+   sensor:m_tot_num_inflections(nodim)=19169      526.688 secs ago
+   sensor:m_vacuum(inHg)=9.92291111111111           0.332 secs ago
+   sensor:m_water_vx(m/s)=0.001959280212329       426.611 secs ago
+   sensor:m_water_vy(m/s)=0.004019379971093       426.615 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+devices:(t/m/s) errs:   0/   0/   0 warn:   1/   1/   0 odd:  70/  10/   1
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+   Hit Control-R to RESUME the mission, i.e. dive!
+   Hit Control-C to END    the mission, i.e. GliderDos
+   Hit Control-E to extend surface time by 5 minutes.
+   Hit Control-W to get device warning reports.
+   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+   Hit Control-T to consci to science computer when comms ready:
+                                               ... communications ready for consci.
+
+Water Velocity Calculations waiting for final gps fix(ideally -330 secs)
+Waypoint: (4851.5000,-12515.3000) Range: 4727m, Bearing: 220deg, Age: 4:57h:m
+Time until diving is: 299 secs
+^W             name in ALLCAPS means CRITICAL device (* => SUPERCRITICAL)
+                  [I Installed] [- Not_Installed]
+                    [u In_use] [- Not_In_use] [X Out_of_Service]
+             name       limits     stats (#total/#mission/#segment)
+                        os w/s w/m os       errors      warnings      oddities
+ 0        simdrvr  -
+ 1    test_driver  -
+ 2          ARGOS* I u  -1  20   5  0
+ 3       WATCHDOG  I u  -1  -1  -1  0
+ 4        DEADMAN  I u  -1  20   5  0
+ 5        CONSOLE* I u  -1  20   5  0
+ 6            GPS  I u  -1  20   5  0
+ 7   attitude_rev  I u   3  20   5  0
+ 8 ocean_pressure  I u   3  20   5  0
+ 9         vacuum  I u   3  20   5  0
+10        battery  I u   3  20   5  0
+11       air_pump  I u   3  20   5  0
+12    pitch_motor  I u   3  20   5  0
+13  science_super  I u   3  20   5  0 [   0   0  0] [   0   0  0] [  43   0  0]
+14        digifin  I u   3  20   5  0 [   0   0  0] [   1   1  0] [   5   4  1]
+15      altimeter  -
+16  altimeter_232  I u   3  20   5  0
+17        IRIDIUM* I u  -1  20   5  0 [   0   0  0] [   0   0  0] [  22   6  0]
+18     leakdetect  I u   3  20   5  0
+19       recovery  -
+20        coulomb  I u   3  20   5  0
+21       veh_temp  I u   3  20   5  0
+22  BUOYANCY_PUMP  -
+23        DE_PUMP  -
+24        HD_PUMP  I u   3  20   5  0
+25       thruster  -
+devices:(t/m/s) errs:   0/   0/   0 warn:   1/   1/   0 odd:  70/  10/   1
+
+
+I heard a character ('CR'), but not the right one
+There were no pending chars in input buffer to drain.
+^R 17934 62 behavior surface_4: User typed Control-R, resuming
+
+
+   I heard a Control-R
+   RESUMING MISSION
+
+ 17934    03520017.mcg LOG FILE CLOSED
+Doing system wide housekeeping.......
+report_heap_size(): M_FREE_HEAP=248.0K(253940 bytes)
+                    M_MIN_FREE_HEAP=167.2K(171260 bytes)
+                    M_SRAM_FREE_HEAP=1293.4K(1324480 bytes)
+                    M_SRAM_MIN_FREE_HEAP=1165.4K(1193368 bytes)
+Running algorithm to free disk space if required
+Not necessary to delete any files at this time
+Scanning free space...
+Megabytes used      on c: = 13.62

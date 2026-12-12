@@ -1,0 +1,39 @@
+Connection Event: Carrier Detect found.
+NO CARRIER
+
+RING
+
+CONNECT 4800/ARQ/V32/LAPM
+2562443    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Thu Dec  3 12:12:13 2026 MT: 2562443
+DR  Location:  4802.943 N -12831.561 E measured     45.685 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4759.958 N -12839.918 E measured    142.842 secs ago
+GPS Location:  4802.943 N -12831.561 E measured     48.372 secs ago
+   sensor:c_autoballast_state(enum)=5             215.103 secs ago
+   sensor:c_climb_bpump(X)=380                    209.724 secs ago
+   sensor:c_dive_bpump(X)=-420                    209.728 secs ago
+   sensor:c_iridium_current_num(enum)=1            903043 secs ago
+   sensor:c_wpt_lat(lat)=4839                     75367.8 secs ago
+   sensor:c_wpt_lon(lon)=-12640                   75367.8 secs ago
+   sensor:m_battery(volts)=14.7541635906794         7.692 secs ago
+   sensor:m_bms_aft_current(amp)=0.162184           3.908 secs ago
+   sensor:m_bms_ebay_current(amp)=0.10875            3.94 secs ago
+   sensor:m_bms_pitch_current(amp)=0.125            3.972 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=144.583915999997        3.827 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=145.171415999996        3.832 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1022        0.071 secs ago
+   sensor:m_iridium_attempt_num(nodim)=2           41.206 secs ago
+   sensor:m_iridium_signal_strength(nodim)=4         29.2 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49795482295482        40.81 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5       40.774 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5       40.739 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=51.6095280000014        3.861 secs ago
+   sensor:m_tot_num_inflections(nodim)=20117      205.881 secs ago
+   sensor:m_vacuum(inHg)=9.39243794871795         104.881 secs ago
+   sensor:m_water_vx(m/s)=-0.001712880367738      109.877 secs ago
+   sensor:m_water_vy(m/s)=0.011988360933287       109.881 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4754.76  

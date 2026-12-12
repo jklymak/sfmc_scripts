@@ -1,0 +1,98 @@
+Connection Event: Carrier Detect found.782.95    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 19:42:07 2026 MT:     782
+DR  Location:  4853.906 N -12509.712 E measured      0.507 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4850.064 N -12508.214 E measured    524.659 secs ago
+GPS Location:  4853.905 N -12509.712 E measured    460.425 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4850.06140010552          1e+308 secs ago
+   sensor:c_wpt_lon(lon)=-12508.212300033          1e+308 secs ago
+   sensor:m_battery(volts)=16.422914876459          3.681 secs ago
+   sensor:m_bms_aft_current(amp)=0.12125            3.959 secs ago
+   sensor:m_bms_ebay_current(amp)=0.041875          3.991 secs ago
+   sensor:m_bms_pitch_current(amp)=0.084376         4.023 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.552492         3.878 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=1.139992        3.882 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1022         0.07 secs ago
+   sensor:m_iridium_attempt_num(nodim)=1           36.448 secs ago
+   sensor:m_iridium_signal_strength(nodim)=2       16.245 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49850427350427        3.625 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5        3.589 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        3.554 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=99.6200026666667        3.911 secs ago
+   sensor:m_tot_num_inflections(nodim)=19139       1e+308 secs ago
+   sensor:m_vacuum(inHg)=9.83693435897436           3.777 secs ago
+   sensor:m_water_vx(m/s)=-0.062154250486658      467.111 secs ago
+   sensor:m_water_vy(m/s)=0.016857264273616       467.115 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+GliderDos N -1 >783.10    No login script found for processing.
+run ini0.mi
+
+Starting Mission: ini0.mi
+timestamp: Tue Nov  3 19:42:36 2026
+load_mission(): Opening Mission file: ini0.mi
+Setting SENSOR u_use_current_correction(nodim) value 0.000000
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 19:42:37 2026 MT:     809
+DR  Location:  4853.906 N -12509.712 E measured      1.138 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4850.064 N -12508.214 E measured    554.101 secs ago
+GPS Location:  4853.905 N -12509.712 E measured    489.867 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4850.06140010552          1e+308 secs ago
+   sensor:c_wpt_lon(lon)=-12508.212300033          1e+308 secs ago
+   sensor:m_battery(volts)=16.4183832648172         2.984 secs ago
+   sensor:m_bms_aft_current(amp)=0.122812           3.211 secs ago
+   sensor:m_bms_ebay_current(amp)=0.066876          3.243 secs ago
+   sensor:m_bms_pitch_current(amp)=0.1025           3.275 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.554988         3.131 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=1.142488        3.135 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023         3.36 secs ago
+   sensor:m_iridium_attempt_num(nodim)=0            0.809 secs ago
+   sensor:m_iridium_signal_strength(nodim)=2       45.688 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49880952380952        2.878 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5        2.842 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        2.806 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=99.6191706666667        3.163 secs ago
+   sensor:m_tot_num_inflections(nodim)=19139       1e+308 secs ago
+   sensor:m_vacuum(inHg)=9.84101230769231            2.99 secs ago
+   sensor:m_water_vx(m/s)=-0.062154250486658      496.554 secs ago
+   sensor:m_water_vy(m/s)=0.016857264273616       496.558 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0         0.152 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+start_alldevices()
+
+PARSED iridium_phone_data for datum# 0: ===========
+   predial initialization cmds (from c:/config/iridinit.0):
+      ATE
+      AT+cbst=6,0,1
+      AT+CSQ
+   dial string: ATD00881600005140
+      from sensors:
+         C_IRIDIUM_LEAD_ZEROS
+         C_IRIDIUM_PHONE_NUM
+   Iridium login script (from c:/config/loginexp.0):   empty or non-existent
+
+PARSED iridium_phone_data for datum# 1: ===========
+   predial initialization cmds (from c:/config/iridinit.1):
+      ATE
+      AT+cbst

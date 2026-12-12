@@ -1,0 +1,94 @@
+Connection Event: Carrier Detect found.
+NO CARRIER
+
+RING
+
+CONNECT 4800/ARQ/V32/LAPM
+2020685    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Fri Nov 27 05:37:43 2026 MT: 2020685
+DR  Location:  4830.867 N -12719.014 E measured    251.177 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4832.732 N -12713.553 E measured    348.146 secs ago
+GPS Location:  4830.867 N -12719.014 E measured    253.196 secs ago
+   sensor:c_autoballast_state(enum)=5             416.232 secs ago
+   sensor:c_climb_bpump(X)=380                    411.215 secs ago
+   sensor:c_dive_bpump(X)=-420                    411.219 secs ago
+   sensor:c_iridium_current_num(enum)=1            361285 secs ago
+   sensor:c_wpt_lat(lat)=4754.76                   114205 secs ago
+   sensor:c_wpt_lon(lon)=-12853.55                 114205 secs ago
+   sensor:m_battery(volts)=15.2181876823197        31.699 secs ago
+   sensor:m_bms_aft_current(amp)=0.090626            3.92 secs ago
+   sensor:m_bms_ebay_current(amp)=0.077812          3.952 secs ago
+   sensor:m_bms_pitch_current(amp)=0.075            3.984 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=116.340264000005         3.84 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=116.927764000005        3.844 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1022        4.071 secs ago
+   sensor:m_iridium_attempt_num(nodim)=2           57.871 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5       40.085 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49810744810745       35.695 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5        35.66 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5       35.625 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=61.0240786666651        3.874 secs ago
+   sensor:m_tot_num_inflections(nodim)=20003      407.371 secs ago
+   sensor:m_vacuum(inHg)=10.1189924786325          19.758 secs ago
+   sensor:m_water_vx(m/s)=-0.007218523444392      315.298 secs ago
+   sensor:m_water_vy(m/s)=0.003134178950533       315.301 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4839.76              126711 secs ago
+   sensor:x_last_wpt_lon(lon)=-12639.06            126711 secs ago
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+2020685    No login script found for processing.
+2020732 12 03520185.mcg LOG FILE CLOSED
+Doing system wide housekeeping.......
+report_heap_size(): M_FREE_HEAP=250.0K(256048 bytes)
+                    M_MIN_FREE_HEAP=167.2K(171232 bytes)
+                    M_SRAM_FREE_HEAP=1293.4K(1324480 bytes)
+                    M_SRAM_MIN_FREE_HEAP=1165.4K(1193368 bytes)
+Running algorithm to free disk space if required
+Not necessary to delete any files at this time
+Scanning free space...
+Megabytes used      on c: = 175.000000
+Megabytes available on c: = 7700.000000
+Megabytes used      on w: = 0.021973
+Megabytes available on w: = 0.978027
+Writing longterm state disk file: c:/state/longterm.sta
+   f_ocean_pressure_min(volts) 0.129032
+   m_avg_climb_rate(m/s) -0.178180
+   m_avg_speed(m/s) 0.444573
+   m_avg_upward_inflection_time(sec) 108.274085
+   m_battery(volts) 15.217641
+   m_coulomb_amphr_total(amp-hrs) 116.932648
+   m_iridium_call_num(nodim) 5704.000000
+   m_iridium_dialed_num(nodim) 13694.000000
+   m_lat(lat) 4830.866800
+   m_lon(lon) -12719.013600
+   m_pump_effective_num_cycles(nodim) 10013.000000
+   m_tot_ballast_pumped_energy(kjoules) 0.000000
+   m_tot_horz_dist(km) 17356.653054
+   m_tot_num_inflections(nodim) 20003.000000
+   m_tot_num_thermal_valve_cmd(nodim) 21133.000000
+   m_weight_drop(bool) 0.000000
+   s_water_depth_avg(m) 200.000000
+   s_water_depth_delta(m) 0.000000
+   s_water_depth_wavelength(m) 100.000000
+   x_hover_ballast_deep(cc) 0.000000
+   x_hover_ballast_shallow(cc) 0.000000
+   x_hover_depth_deep(m) 0.000000
+   x_hover_depth_shallow(m) 0.000000
+   x_last_wpt_lat(lat) 4839.760000
+   x_last_wpt_lon(lon) -12639.060000
+Housekeeping is done
+2020749 15 03520186.mcg LOG FILE OPENED
+2020749    init_gps_input()
+2020749    behavior surface_4: SUBSTATE 7 ->10 : Waiting for final gps fix
+2020749    behavior surface_4: TIMED OUT WAITING FOR A CHARACTER
+
+surface_4: Waiting for final GPS fix.
+2020749    disabling Iridium console...

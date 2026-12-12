@@ -1,0 +1,670 @@
+1:19:56[listener] listening: SFMC state: disconnected
+01:21:13Connection Event: Carrier Detect found.
+01:21:13NO CARRIER
+01:21:13RING
+01:21:13NO CARRIER
+01:21:13RING
+01:21:13CONNECT 4800/ARQ/V32/LAPM
+01:21:13116468    Iridium console active and ready...
+01:21:13Vehicle Name: maria_997
+01:21:13Curr Time: Sat Dec  5 01:20:55 2026 MT:  116468
+01:21:13[connection] connected (connection 362935)
+01:21:13DR  Location:  5138.421 N -12823.335 E measured    100.847 secs ago
+01:21:13GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 se
+01:21:13<dockserver command="dockzr -archive *">
+01:21:13not found>*<
+01:21:13[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+01:21:13  [-d <path1>] <file11> <file12> ... <file1N>
+01:21:13  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+01:21:13</dockserver>
+01:21:14cs ago
+01:21:14GPS Invalid :  5138.623 N -12823.227 E measured    150.859 secs ago
+01:21:14[script] state=verifyInitialDockzr name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:21:14GPS Location:  5138.421 N -12823.335 E measured    101.012 secs ago
+01:21:14   sensor:c_autoballast_state(enum)=5             168.831 secs ago
+01:21:14   sensor:c_climb_bpump(X)=420                    168.835 secs ago
+01:21:14   sensor:c_dive_bpump(X)=-380                    168.839 secs ago
+01:21:14   sensor:c_iridium_current_num(enum)=1           12735.2 secs ago
+01:21:14   sensor:c_wpt_lat(lat)=5127.84                  26430.1 secs ago
+01:21:14   sensor:c_wpt_lon(lon)=-12830                   26430.1 secs ago
+01:21:14   sensor:m_battery(volts)=16.3662507599754            40 secs ago
+01:21:15[script] state=initialDockszr name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:21:15   sensor:m_bms_aft_current(amp)=0.126874           3.926 secs ago
+01:21:15   sensor:m_bms_ebay_current(amp)=0.137812          3.957 secs ago
+01:21:15   sensor:m_bms_pitch_current(amp)=0.09625          3.989 secs ago
+01:21:15   sensor:m_coulomb_amphr(amp-hrs)=12.18749         3.844 secs ago
+01:21:15   sensor:m_coulomb_amphr_total(amp-hrs)=12.742492        3.848 secs ago
+01:21:15   sensor:m_digifin_leakdetect_reading(nodim)=1022        4.076 secs ago
+01:21:15   sensor:m_iridium_attempt_num(nodim)=4           40.331 secs ago
+01:21:16   sensor:m_iridium_signal_strength(nodim)=4       19.956 secs ago
+01:21:16   sensor:m_leakdetect_voltage(volts)=2.49905372405372       31.773 secs ago
+01:21:16   sensor:m_leakdetect_v
+01:21:16[surfacing parsed] 51.64035, -128.38892  (fix 101 s old)
+01:21:16[proximity] fix 51.64035, -128.38892 is 8.99 km from target, INSIDE 15.00 km radius; would send: to-glider [yo70.ma], to-science [] (dry run)
+01:21:16<dockserver command="dockszr -archive *">
+01:21:16not found>*<
+01:21:16[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+01:21:16  [-d <path1>] <file11> <file12> ... <file1N>
+01:21:16  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+01:21:16</dockserver>
+01:21:16[script] state=verifyInitialDockszr name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:21:16oltage_forward(volts)=2.49072039072039       31.737 secs ago
+01:21:16   sensor:m_leakdetect_voltage_science(volts)=2.49383394383394       31.701 secs ago
+01:21:16   sensor:m_lithium_battery_relative_charge(%)=95.7525026666667        3.876 secs ago
+01:21:16   sensor:m_tot_num_inflections(nodim)=5482       116.943 secs ago
+01:21:16   sensor:m_vacuum(inHg)=8.89261572649572         124.011 secs ago
+01:21:17   sensor:m_water_vx(m/s)=-0.001072536217152      104.946 secs ago
+01:21:17   sensor:m_water_vy(m/s)=-0.000169749106351       104.95 secs ago
+01:21:17   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:21:17   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:21:17   sensor:x_last_wpt_lat(lat)=5142.3              26430.2 secs ago
+01:21:17[script] state=sendzrma name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:21:18   sensor:x_last_wpt_lon(lon)=-12822.08           26430.2 secs ago
+01:21:18116468    No login script found for processing.
+01:21:18:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0289 C_FIN:0.0000
+01:21:18:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0695 C_FIN:0.0000
+01:21:18:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0434 C_FIN:0.0000
+01:21:19Glider maria_997 at surface.
+01:21:19Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+01:21:20MissionName:markitt.mi MissionNum:maria_997-2026-336-3-34 (0122.0034)
+01:21:20Vehicle Name: maria_997
+01:21:20Curr Time: Sat Dec  5 01:21:15 2026 MT:  116489
+01:21:20DR  Location:  5138.421 N -12823.335 E measured    120.907 secs ago
+01:21:20GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+01:21:21GPS Invalid :  5138.623 N -12823.227 E measured    170.918 secs ago
+01:21:22GPS Location:  5138.421 N -12823.335 E measured    121.071 secs ago
+01:21:22   sensor:c_autoballast_state(enum)=5             188.891 secs ago
+01:21:22   sensor:c_climb_bpump(X)=420                    188.895 secs ago
+01:21:22   sensor:c_dive_bpump(X)=-380                    188.898 secs ago
+01:21:23   sensor:c_iridium_current_num(enum)=1           12755.2 secs ago
+01:21:23   sensor:c_wpt_lat(lat)=5127.84                  26450.1 secs ago
+01:21:24   sensor:c_wpt_lon(lon)=-12830                   26450.2 secs ago
+01:21:24   sensor:m_battery(volts)=16.3662507599754         60.06 secs ago
+01:21:25   sensor:m_bms_aft_current(amp)=0.141876           3.277 secs ago
+01:21:25   sensor:m_bms_ebay_current(amp)=0.1375            3.309 secs ago
+01:21:25   sensor:m_bms_pitch_current(amp)=0.102812          3.34 secs ago
+01:21:26   sensor:m_coulomb_amphr(amp-hrs)=12.18993         3.196 secs ago
+01:21:26   sensor:m_coulomb_amphr_total(amp-hrs)=12.744932        3.199 secs ago
+01:21:27   sensor:m_digifin_leakdetect_reading(nodim)=1022        7.566 secs ago
+01:21:27   sensor:m_iridium_attempt_num(nodim)=4           60.391 secs ago
+01:21:27   sensor:m_iridium_signal_strength(nodim)=4       40.016 secs ago
+01:21:28   sensor:m_leakdetect_voltage(volts)=2.49905372405372       51.832 secs ago
+01:21:28   sensor:m_leakdetect_voltage_forward(volts)=2.49072039072039       51.796 secs ago
+01:21:28   sensor:m_leakdetect_voltage_science(volts)=2.49383394383394       51.761 secs ago
+01:21:29   sensor:m_lithium_battery_relative_charge(%)=95.7516893333333        3.227 secs ago
+01:21:29   sensor:m_tot_num_inflections(nodim)=5482       137.003 secs ago
+01:21:29   sensor:m_vacuum(inHg)=9.73749162393162          19.708 secs ago
+01:21:30   sensor:m_water_vx(m/s)=-0.001072536217152      125.006 secs ago
+01:21:30   sensor:m_water_vy(m/s)=-0.000169749106351      125.009 secs ago
+01:21:30   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:21:31   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:21:31   sensor:x_last_wpt_lat(lat)=5142.3              26450.2 secs ago
+01:21:32   sensor:x_last_wpt_lon(lon)=-12822.08           26450.2 secs ago
+01:21:36devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:21:36[script] state=verifyzrma name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:21:36ABORT HISTORY: total since reset: 0
+01:21:36   Hit Control-R to RESUME the mission, i.e. dive!
+01:21:36   Hit Control-C to END    the mission, i.e. GliderDos
+01:21:36   Hit Control-E to extend surface time by 5 minutes.
+01:21:36   Hit Control-W to get device warning reports.
+01:21:36   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+01:21:36   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+01:21:36   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+01:21:36   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+01:21:37   Hit Control-T to consci to science computer when comms ready:
+01:21:37                                               ... communications ready for consci.
+01:21:37Wat
+01:21:37<dockserver command="!dockzr -archive *">
+01:21:37not found>*<
+01:21:37[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+01:21:37  [-d <path1>] <file11> <file12> ... <file1N>
+01:21:37  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+01:21:37</dockserver>
+01:21:37er Velocity Calculations COMPLETE
+01:21:37[script] state=sendszr name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:21:37Waypoint: (5127.8400,-12830.0000) Range: 21071m, Bearing: 183deg, Age: 7:20h:m
+01:21:37Time until diving is: 175 secs
+01:21:37:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0753 C_FIN:0.0000
+01:22:19Glider maria_997 at surface.
+01:22:19Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+01:22:19MissionName:markitt.mi MissionNum:maria_997-2026-336-3-34 (0122.0034)
+01:22:20Vehicle Name: maria_997
+01:22:20Curr Time: Sat Dec  5 01:22:15 2026 MT:  116549
+01:22:20DR  Location:  5138.421 N -12823.335 E measured    180.913 secs ago
+01:22:20GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+01:22:21GPS Invalid :  5138.623 N -12823.227 E measured    230.924 secs ago
+01:22:22GPS Location:  5138.421 N -12823.335 E measured    181.078 secs ago
+01:22:22   sensor:c_autoballast_state(enum)=5             248.897 secs ago
+01:22:22   sensor:c_climb_bpump(X)=420                    248.901 secs ago
+01:22:23   sensor:c_dive_bpump(X)=-380                    248.905 secs ago
+01:22:23   sensor:c_iridium_current_num(enum)=1           12815.2 secs ago
+01:22:24   sensor:c_wpt_lat(lat)=5127.84                  26510.2 secs ago
+01:22:24   sensor:c_wpt_lon(lon)=-12830                   26510.2 secs ago
+01:22:24   sensor:m_battery(volts)=16.3648784312306        59.071 secs ago
+01:22:24   sensor:m_bms_aft_current(amp)=0.095312           3.423 secs ago
+01:22:25   sensor:m_bms_ebay_current(amp)=0.12              3.455 secs ago
+01:22:25   sensor:m_bms_pitch_current(amp)=0.078438         3.487 secs ago
+01:22:25   sensor:m_coulomb_amphr(amp-hrs)=12.195058        3.342 secs ago
+01:22:26   sensor:m_coulomb_amphr_total(amp-hrs)=12.75006        3.346 secs ago
+01:22:26   sensor:m_digifin_leakdetect_reading(nodim)=1022        3.572 secs ago
+01:22:26   sensor:m_iridium_attempt_num(nodim)=4          120.397 secs ago
+01:22:27   sensor:m_iridium_signal_strength(nodim)=4      100.022 secs ago
+01:22:27   sensor:m_leakdetect_voltage(volts)=2.4990231990232       51.278 secs ago
+01:22:28   sensor:m_leakdetect_voltage_forward(volts)=2.49102564102564       51.242 secs ago
+01:22:28   sensor:m_leakdetect_voltage_science(volts)=2.49401709401709       51.207 secs ago
+01:22:29   sensor:m_lithium_battery_relative_charge(%)=95.74998        3.373 secs ago
+01:22:29   sensor:m_tot_num_inflections(nodim)=5482       197.008 secs ago
+01:22:30   sensor:m_vacuum(inHg)=9.73749162393162          79.714 secs ago
+01:22:30   sensor:m_water_vx(m/s)=-0.001072536217152      185.012 secs ago
+01:22:31   sensor:m_water_vy(m/s)=-0.000169749106351      185.015 secs ago
+01:22:31   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:22:31   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:22:31   sensor:x_last_wpt_lat(lat)=5142.3              26510.2 secs ago
+01:22:34   sensor:x_last_wpt_lon(lon)=-12822.08           26510.2 secs ago
+01:22:35devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:22:35ABORT HISTORY: total since reset: 0
+01:22:35   Hit Control-R to RESUME the mission, i.e. dive!
+01:22:35   Hit Control-C to END    the mission, i.e. GliderDos
+01:22:35   Hit Control-E to extend surface time by 5 minutes.
+01:22:35   Hit Control-W to get device warning reports.
+01:22:35   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+01:22:35   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+01:22:35   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+01:22:35   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+01:22:35   Hit Control-T to consci to science computer when comms ready:
+01:22:36                                               ... com
+01:22:36<dockserver command="!dockszr -archive *">
+01:22:36not found>*<
+01:22:36[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+01:22:36  [-d <path1>] <file11> <file12> ... <file1N>
+01:22:36  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+01:22:36</dockserver>
+01:22:36munications ready for consci.
+01:22:36Water Velocity Calculations COMPLETE
+01:22:36[script] state=verifyszr name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:22:37Waypoint: (5127.8400,-12830.0000) Range: 21071m, Bearing: 183deg, Age: 7:21h:m
+01:22:37Time until diving is: 115 secs
+01:22:37[script] state=sendzModem name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:23:22Glider maria_997 at surface.
+01:23:22Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+01:23:23MissionName:markitt.mi MissionNum:maria_997-2026-336-3-34 (0122.0034)
+01:23:23Vehicle Name: maria_997
+01:23:24Curr Time: Sat Dec  5 01:23:18 2026 MT:  116612
+01:23:24DR  Location:  5138.421 N -12823.335 E measured     244.32 secs ago
+01:23:24GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+01:23:25GPS Invalid :  5138.623 N -12823.227 E measured    294.331 secs ago
+01:23:26GPS Location:  5138.421 N -12823.335 E measured    244.485 secs ago
+01:23:26   sensor:c_autoballast_state(enum)=5             312.304 secs ago
+01:23:26   sensor:c_climb_bpump(X)=420                    312.308 secs ago
+01:23:26   sensor:c_dive_bpump(X)=-380                    312.311 secs ago
+01:23:27   sensor:c_iridium_current_num(enum)=1           12878.6 secs ago
+01:23:27   sensor:c_wpt_lat(lat)=5127.84                  26573.6 secs ago
+01:23:27   sensor:c_wpt_lon(lon)=-12830                   26573.6 secs ago
+01:23:28   sensor:m_battery(volts)=16.3640946174115        58.646 secs ago
+01:23:28   sensor:m_bms_aft_current(amp)=0.074376           3.406 secs ago
+01:23:28   sensor:m_bms_ebay_current(amp)=0.0975            3.438 secs ago
+01:23:29   sensor:m_bms_pitch_current(amp)=0.063437          3.47 secs ago
+01:23:29   sensor:m_coulomb_amphr(amp-hrs)=12.201162        3.325 secs ago
+01:23:29   sensor:m_coulomb_amphr_total(amp-hrs)=12.756164        3.329 secs ago
+01:23:29   sensor:m_digifin_leakdetect_reading(nodim)=1022        7.565 secs ago
+01:23:30   sensor:m_iridium_attempt_num(nodim)=4          183.804 secs ago
+01:23:30   sensor:m_iridium_signal_strength(nodim)=4      163.429 secs ago
+01:23:31   sensor:m_leakdetect_voltage(volts)=2.4993894993895       50.679 secs ago
+01:23:31   sensor:m_leakdetect_voltage_forward(volts)=2.49096459096459       50.643 secs ago
+01:23:32   sensor:m_leakdetect_voltage_science(volts)=2.49416971916972       50.608 secs ago
+01:23:32   sensor:m_lithium_battery_relative_charge(%)=95.7479453333333        3.356 secs ago
+01:23:33   sensor:m_tot_num_inflections(nodim)=5482       260.416 secs ago
+01:23:33   sensor:m_vacuum(inHg)=9.99727247863247          19.225 secs ago
+01:23:33   sensor:m_water_vx(m/s)=-0.001072536217152      248.419 secs ago
+01:23:34   sensor:m_water_vy(m/s)=-0.000169749106351      248.423 secs ago
+01:23:34   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:23:35   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:23:35   sensor:x_last_wpt_lat(lat)=5142.3              26573.6 secs ago
+01:23:38   sensor:x_last_wpt_lon(lon)=-12822.08           26573.6 secs ago
+01:23:39devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:23:39ABORT HISTORY: total since reset: 0
+01:23:39   Hit Control-R to RESUME the mission, i.e. dive!
+01:23:39   Hit Control-C to END    the mission, i.e. GliderDos
+01:23:39   Hit Control-E to extend surface time by 5 minutes.
+01:23:39   Hit Control-W to get device warning reports.
+01:23:39   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+01:23:39   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+01:23:39   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+01:23:39   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+01:23:39   Hit Control-T to consci to science computer when comms ready:
+01:23:39[script] state=verifyzModem name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:23:40                                               ... communications ready for consci.
+01:23:40Water Velocity Calculations COMPLETE
+01:23:40Waypoint: (5127.8400,-12830.0000) Range: 21071m, Bearing: 183deg, Age: 7:22h:m
+01:23:40Time until diving is: 52 secs
+01:23:44[script] state=waitForTransfer name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:23:49s *.sbd *.tbd *.scd *.tcd -num=3
+01:23:49--------------------------------
+01:23:49116639 23 01220034.mcg LOG FILE CLOSED
+01:23:53SCIENCE DATA LOGGING: science IS running
+01:23:53[script] state=waitForNewTypeGliderSideTransfer name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:23:57CONSCI REQUESTED (using IRIDIUM as console)
+01:23:58ASKING SCIENCE COMPUTER TO SWITCH TO COMMAND MODE via IRIDIUM
+01:23:58SWITCHING TO SCIENCE COMMAND MODE over IRIDIUM
+01:23:59Normal operation resumes when:
+01:23:59    SciDos> QUIT              -or-
+01:23:59    Lose CD (unplug freewave/hangup iridium) -or-
+01:24:00    run longer than U_SCI_CMD_MAX_CONSCI_TIME(3600)s
+01:24:00116648 26 Neutering the Freewave Console
+01:24:00SCI: Implicitly limiting total transfer to 1800 secs, representing 180 KB total size
+01:24:00SCI: Enumerating and selecting files
+01:24:01About to send 3 files
+01:24:01Prechecking is not necessary for this invocation
+01:24:01START
+01:24:01**B00000000000000
+01:24:14Starting zModem transfer of 01220034.tcd to/from maria_997 size is 2588
+01:24:21Total Bytes sent/received: 1024
+01:24:24Total Bytes sent/received: 2048
+01:24:25Total Bytes sent/received: 2588
+01:24:25zModem transfer DONE for file 01220034.tcd
+01:24:39Starting zModem transfer of 01220033.tcd to/from maria_997 size is 2093
+01:24:45Total Bytes sent/received: 1024
+01:24:46Total Bytes sent/received: 2048
+01:24:46Total Bytes sent/received: 2093
+01:24:46zModem transfer DONE for file 01220033.tcd
+01:24:58Starting zModem transfer of 01220032.tcd to/from maria_997 size is 2072
+01:25:10Total Bytes sent/received: 1025
+01:25:18Total Bytes sent/received: 1024
+01:25:18Total Bytes sent/received: 2048
+01:25:18Total Bytes sent/received: 2072
+01:25:18zModem transfer DONE for file 01220032.tcd
+01:25:26.
+01:25:26SCI: Sent 3 file(s):
+01:25:2601220034.tcd  01220033.tcd  01220032.tcd
+01:25:26SCI: SUCCESS
+01:25:26116735 47 Freewave console restored
+01:25:26REVERTING FROM SCIENCE COMMAND MODE
+01:25:27SCIENCE COMMAND MODE TERMINATED because:
+01:25:27   Science Program QUIT (cts lowered)
+01:25:28116738    GLD: Enumerating and selecting files
+01:25:29**^XB0800000000022d
+01:25:29DELAbout to send 3 files
+01:25:30Prechecking is not necessary for this invocation
+01:25:30selected IRIDIUM
+01:25:30116738    save_and_change_sensors()....
+01:25:30          Changed u_use_ctd_depth_for_flying from 0 to 0
+01:25:30          Changed c_science_on from 1 to 0
+01:25:31116738    save_and_change_sensors()....
+01:25:31          Changed c_science_printout from 0 to 0
+01:25:31Waiting for motors idle
+01:25:35START
+01:25:35**B00000000000000
+01:25:45Starting zModem transfer of 01220034.scd to/from maria_997 size is 5672
+01:25:51Total Bytes sent/received: 1024
+01:25:57Total Bytes sent/received: 2048
+01:26:02Total Bytes sent/received: 3072
+01:26:08Total Bytes sent/received: 4096
+01:26:11Total Bytes sent/received: 5120
+01:26:12Total Bytes sent/received: 5672
+01:26:12zModem transfer DONE for file 01220034.scd
+01:26:21Starting zModem transfer of 01220033.scd to/from maria_997 size is 5852
+01:26:27Total Bytes sent/received: 1024
+01:26:37Total Bytes sent/received: 2048
+01:26:40Total Bytes sent/received: 3072
+01:26:44Total Bytes sent/received: 4096
+01:26:48Total Bytes sent/received: 5120
+01:26:49Total Bytes sent/received: 5852
+01:26:49zModem transfer DONE for file 01220033.scd
+01:26:59Starting zModem transfer of 01220032.scd to/from maria_997 size is 5521
+01:27:05Total Bytes sent/received: 1024
+01:27:10Total Bytes sent/received: 2048
+01:27:20Total Bytes sent/received: 3072
+01:27:38Total Bytes sent/received: 4096
+01:27:39Total Bytes sent/received: 5120
+01:27:40Total Bytes sent/received: 5521
+01:27:40zModem transfer DONE for file 01220032.scd
+01:27:43116872    restore_sensors()....
+01:27:43          Restored u_use_ctd_depth_for_flying from 0 to 0
+01:27:44          Restored c_science_on from 0 to 1
+01:27:44116872    restore_sensors()....
+01:27:44116872    restore_sensors()....
+01:27:44          Restored c_science_printout from 0 to 0
+01:27:45SHUFFLING FILES ...
+01:27:47116873    GLD: Sent 3 file(s):
+01:27:4701220034.scd  01220033.scd  01220032.scd
+01:27:47GLD: SUCCESS
+01:27:47Glider-Science software version match: 311349.400000
+01:27:47Science hardware version is 3.000000
+01:27:47116876 48 SCI:PROGLET house_elf begin() called
+01:27:47116876    SCI:   house_elf: Version 1.2
+01:27:48116876    SCI:PROGLET rbrctd begin() called
+01:27:48116876    SCI:PROGLET rinkoII begin() called
+01:27:48[script] state=sendCtrlW name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:27:49116876    SCI:   rinkoII: Version 0.0
+01:27:49116876    SCI:     rinkoII:  Will be sending following data to glider:
+01:27:49116876    SCI:           sci_rinkoii_temp(degc)
+01:27:50116876    SCI:           sci_rinkoii_do(%)
+01:27:56116876    SCI:           sci_rinkoii_voltage(volts)
+01:27:56116876    SCI:           sci_rinkoii_timestamp(timestamp)
+01:27:57116876    SCI:Bit(0) raise count is now 0.
+01:27:57116876    SCI:Bit(0) raise count is now 0.
+01:27:57116876    SCI:PROGLET house_elf start() called
+01:27:58116876    SCI:       house_elf_run(): 0 error(s) in a row. (5 is fatal)
+01:27:58116876    SCI:       house_elf_run(): 0 error(s) since house_elf_begin(). (50 is fatal)
+01:27:58116884 49 01220035.mcg LOG FILE OPENED
+01:27:58--------------------------------
+01:27:59116884    behavior surface_4: SUBSTATE 7 ->7 : After data transmission, waiting for control-C to exit/resume
+01:27:59Glider maria_997 at surface.
+01:27:59Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+01:28:00MissionName:markitt.mi MissionNum:maria_997-2026-336-3-35 (0122.0035)
+01:28:00Vehicle Name: maria_997
+01:28:00Curr Time: Sat Dec  5 01:27:52 2026 MT:  116886
+01:28:00DR  Location:  5138.421 N -12823.335 E measured    518.057 secs ago
+01:28:00GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+01:28:11GPS Invalid :  5138.623 N -12823.227 E measured    568.068 secs ago
+01:28:12GPS Location:  5138.421 N -12823.335 E measured    518.221 secs ago
+01:28:12   sensor:c_autoballast_state(enum)=5             586.041 secs ago
+01:28:12   sensor:c_climb_bpump(X)=420                    586.044 secs ago
+01:28:12   sensor:c_dive_bpump(X)=-380                    586.048 secs ago
+01:28:13   sensor:c_iridium_current_num(enum)=1           13152.4 secs ago
+01:28:13   sensor:c_wpt_lat(lat)=5127.84                  26847.3 secs ago
+01:28:14   sensor:c_wpt_lon(lon)=-12830                   26847.3 secs ago
+01:28:14   sensor:m_battery(volts)=16.359451340958          0.324 secs ago
+01:28:14   sensor:m_bms_aft_current(amp)=0.1325             0.552 secs ago
+01:28:15   sensor:m_bms_ebay_current(amp)=0.15344           0.583 secs ago
+01:28:15   sensor:m_bms_pitch_current(amp)=0.102188         0.615 secs ago
+01:28:16   sensor:m_coulomb_amphr(amp-hrs)=12.22753         0.471 secs ago
+01:28:16   sensor:m_coulomb_amphr_total(amp-hrs)=12.782532        0.474 secs ago
+01:28:17   sensor:m_digifin_leakdetect_reading(nodim)=1022        0.702 secs ago
+01:28:18   sensor:m_iridium_attempt_num(nodim)=0          253.644 secs ago
+01:28:18   sensor:m_iridium_signal_strength(nodim)=4      437.165 secs ago
+01:28:19   sensor:m_leakdetect_voltage(volts)=2.4980463980464        0.217 secs ago
+01:28:19   sensor:m_leakdetect_voltage_forward(volts)=2.48974358974359        0.181 secs ago
+01:28:20   sensor:m_leakdetect_voltage_science(volts)=2.49304029304029        0.145 secs ago
+01:28:20   sensor:m_lithium_battery_relative_charge(%)=95.739156        0.502 secs ago
+01:28:21   sensor:m_tot_num_inflections(nodim)=5482       534.152 secs ago
+01:28:21   sensor:m_vacuum(inHg)=10.0033217094017           0.327 secs ago
+01:28:22   sensor:m_water_vx(m/s)=-0.001072536217152      522.155 secs ago
+01:28:22   sensor:m_water_vy(m/s)=-0.000169749106351      522.159 secs ago
+01:28:23   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:28:24   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:28:24   sensor:x_last_wpt_lat(lat)=5142.3              26847.4 secs ago
+01:28:27   sensor:x_last_wpt_lon(lon)=-12822.08           26847.4 secs ago
+01:28:28devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:28:28ABORT HISTORY: total since reset: 0
+01:28:28   Hit Control-R to RESUME the mission, i.e. dive!
+01:28:28   Hit Control-C to END    the mission, i.e. GliderDos
+01:28:28[script] state=waitForDevicesListStart name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:28:29   Hit Control-E to extend surface time by 5 minutes.
+01:28:29   Hit Control-W to get device warning reports.
+01:28:29   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+01:28:29   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+01:28:29   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+01:28:29   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+01:28:30   Hit Control-T to consci to science computer when comms ready:
+01:28:30                                               ... communications ready for consci.
+01:28:30Water Velocity Calculations COMPLETE
+01:28:30Waypoint: (5127.8400,-12830.0000) Range: 21071m, Bearing: 183deg, Age: 7:27h:m
+01:28:31Time until diving is: 299 secs
+01:28:31:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0521 C_FIN:0.0000
+01:28:32^W             name in ALLCAPS means CRITICAL device (* => SUPERCRITICAL)
+01:28:32[script] state=waitForDevicesListEnd name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:28:33                  [I Installed] [- Not_Installed]
+01:28:33                    [u In_use] [- Not_In_use] [X Out_of_Service]
+01:28:34             name       limits     stats (#total/#mission/#segment)
+01:28:34                        os w/s w/m os       errors      warnings      oddities
+01:28:34 0        simdrvr  -
+01:28:35 1    test_driver  -
+01:28:35 2          ARGOS* I u  -1  20   5  0
+01:28:36 3       WATCHDOG  I u  -1  -1  -1  0
+01:28:36 4        DEADMAN  I u  -1  20   5  0
+01:28:36 5        CONSOLE* I u  -1  20   5  0
+01:28:36 6            GPS  I u  -1  20   5  0 [   0   0  0] [   2   2  0] [   0   0  0]
+01:28:37 7   attitude_rev  I u   3  20   5  0
+01:28:37 8 ocean_pressure  I u   3  20   5  0
+01:28:37 9         vacuum  I u   3  20   5  0
+01:28:3710        battery  I u   3  20   5  0
+01:28:3711       air_pump  I u   3  20   5  0
+01:28:3712    pitch_motor  I u   3  20   5  0
+01:28:4413  science_super  I u   3  20   5  0 [   0   0  0] [   0   0  0] [   2   0  0]
+01:28:4514        digifin  I u   3  20   5  0 [   0   0  0] [   2   2  0] [  28  27  1]
+01:28:4515      altimeter  -
+01:28:4516  altimeter_232  I u   3  20   5  0
+01:28:4617        IRIDIUM* I u  -1  20   5  0 [   0   0  0] [   0   0  0] [  56  36  0]
+01:28:4618     leakdetect  I u   3  20   5  0
+01:28:4619       recovery  -
+01:28:4620        coulomb  I u   3  20   5  0 [   0   0  0] [   0   0  0] [   2   2  0]
+01:28:4621       veh_temp  I u   3  20   5  0
+01:28:4622  BUOYANCY_PUMP  -
+01:28:4723        DE_PUMP  -
+01:28:47[script] state=sendzrPreResume name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:28:4724        HD_PUMP  I u   3  20   5  0
+01:28:4725       thruster  I u   3  20   5  0
+01:28:47devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:28:48:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0579 C_FIN:0.0000
+01:28:48I heard a character ('CR'), but not the right one
+01:28:48There were no pending chars in input buffer to drain.
+01:28:49:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0521 C_FIN:0.0000
+01:28:49:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0666 C_FIN:0.0000
+01:29:00Glider maria_997 at surface.
+01:29:00Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+01:29:01MissionName:markitt.mi MissionNum:maria_997-2026-336-3-35 (0122.0035)
+01:29:01Vehicle Name: maria_997
+01:29:01Curr Time: Sat Dec  5 01:28:56 2026 MT:  116949
+01:29:01DR  Location:  5138.421 N -12823.335 E measured    581.799 secs ago
+01:29:02GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+01:29:02GPS Invalid :  5138.623 N -12823.227 E measured     631.81 secs ago
+01:29:04GPS Location:  5138.421 N -12823.335 E measured    581.963 secs ago
+01:29:04   sensor:c_autoballast_state(enum)=5             649.783 secs ago
+01:29:04   sensor:c_climb_bpump(X)=420                    649.787 secs ago
+01:29:04   sensor:c_dive_bpump(X)=-380                     649.79 secs ago
+01:29:08   sensor:c_iridium_current_num(enum)=1           13216.1 secs ago
+01:29:08   sensor:c_wpt_lat(lat)=5127.84                    26911 secs ago
+01:29:09   sensor:c_wpt_lon(lon)=-12830                     26911 secs ago
+01:29:09   sensor:m_battery(volts)=16.3583506513067         3.232 secs ago
+01:29:10   sensor:m_bms_aft_current(amp)=0.068438           3.409 secs ago
+01:29:10   sensor:m_bms_ebay_current(amp)=0.093124          3.441 secs ago
+01:29:10   sensor:m_bms_pitch_current(amp)=0.060938         3.472 secs ago
+01:29:14   sensor:m_coulomb_amphr(amp-hrs)=12.233634        3.328 secs ago
+01:29:14   sensor:m_coulomb_amphr_total(amp-hrs)=12.788636        3.331 secs ago
+01:29:14   sensor:m_digifin_leakdetect_reading(nodim)=1022        7.569 secs ago
+01:29:14   sensor:m_iridium_attempt_num(nodim)=0          317.386 secs ago
+01:29:15   sensor:m_iridium_signal_strength(nodim)=4      500.908 secs ago
+01:29:15   sensor:m_leakdetect_voltage(volts)=2.49942002442002        3.224 secs ago
+01:29:16   sensor:m_leakdetect_voltage_forward(volts)=2.49102564102564        3.188 secs ago
+01:29:16   sensor:m_leakdetect_voltage_science(volts)=2.49508547008547        3.153 secs ago
+01:29:16   sensor:m_lithium_battery_relative_charge(%)=95.7371213333333        3.359 secs ago
+01:29:17   sensor:m_tot_num_inflections(nodim)=5482       597.895 secs ago
+01:29:17   sensor:m_vacuum(inHg)=10.0033217094017           64.07 secs ago
+01:29:18   sensor:m_water_vx(m/s)=-0.001072536217152      585.898 secs ago
+01:29:18   sensor:m_water_vy(m/s)=-0.000169749106351      585.901 secs ago
+01:29:18   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:29:19   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:29:19   sensor:x_last_wpt_lat(lat)=5142.3              26911.1 secs ago
+01:29:23   sensor:x_last_wpt_lon(lon)=-12822.08           26911.1 secs ago
+01:29:24devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:29:24ABORT HISTORY: total since reset: 0
+01:29:24   Hit Control-R to RESUME the mission, i.e. dive!
+01:29:24   Hit Control-C to END    the mission, i.e. GliderDos
+01:29:24   Hit Control-E to extend surface time by 5 minutes.
+01:29:24   Hit Control-W to get device warning reports.
+01:29:24   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+01:29:24   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+01:29:24   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+01:29:24   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+01:29:24   Hit Control-T to consci to science computer when comms ready:
+01:29:24                                               ... communications ready for consci.
+01:29:24Water Ve
+01:29:24<dockserver command="!dockzr -archive *">
+01:29:24not found>*<
+01:29:24[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+01:29:24  [-d <path1>] <file11> <file12> ... <file1N>
+01:29:24  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+01:29:24</dockserver>
+01:29:24locity Calculations COMPLETE
+01:29:24[script] state=verifyzrPreResume name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:29:25Waypoint: (5127.8400,-12830.0000) Range: 21071m, Bearing: 183deg, Age: 7:28h:m
+01:29:25Time until diving is: 235 secs
+01:29:25[script] state=sendszrPreResume name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:29:33:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0695 C_FIN:0.0000
+01:30:00Glider maria_997 at surface.
+01:30:00Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+01:30:01MissionName:markitt.mi MissionNum:maria_997-2026-336-3-35 (0122.0035)
+01:30:01Vehicle Name: maria_997
+01:30:02Curr Time: Sat Dec  5 01:29:56 2026 MT:  117010
+01:30:02DR  Location:  5138.421 N -12823.335 E measured    641.813 secs ago
+01:30:02GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+01:30:03GPS Invalid :  5138.623 N -12823.227 E measured    691.824 secs ago
+01:30:03GPS Location:  5138.421 N -12823.335 E measured    641.978 secs ago
+01:30:03   sensor:c_autoballast_state(enum)=5             709.797 secs ago
+01:30:03   sensor:c_climb_bpump(X)=420                    709.801 secs ago
+01:30:04   sensor:c_dive_bpump(X)=-380                    709.804 secs ago
+01:30:04   sensor:c_iridium_current_num(enum)=1           13276.1 secs ago
+01:30:05   sensor:c_wpt_lat(lat)=5127.84                  26971.1 secs ago
+01:30:05   sensor:c_wpt_lon(lon)=-12830                   26971.1 secs ago
+01:30:05   sensor:m_battery(volts)=16.3583506513067        63.246 secs ago
+01:30:06   sensor:m_bms_aft_current(amp)=0.069064           3.424 secs ago
+01:30:06   sensor:m_bms_ebay_current(amp)=0.093124          3.456 secs ago
+01:30:07   sensor:m_bms_pitch_current(amp)=0.060625         3.487 secs ago
+01:30:07   sensor:m_coulomb_amphr(amp-hrs)=12.238762        3.343 secs ago
+01:30:07   sensor:m_coulomb_amphr_total(amp-hrs)=12.793764        3.347 secs ago
+01:30:08   sensor:m_digifin_leakdetect_reading(nodim)=1022        3.573 secs ago
+01:30:08   sensor:m_iridium_attempt_num(nodim)=0            377.4 secs ago
+01:30:09   sensor:m_iridium_signal_strength(nodim)=4      560.922 secs ago
+01:30:09   sensor:m_leakdetect_voltage(volts)=2.49942002442002       63.238 secs ago
+01:30:09   sensor:m_leakdetect_voltage_forward(volts)=2.49102564102564       63.202 secs ago
+01:30:09   sensor:m_leakdetect_voltage_science(volts)=2.49508547008547       63.167 secs ago
+01:30:10   sensor:m_lithium_battery_relative_charge(%)=95.735412        3.374 secs ago
+01:30:10   sensor:m_tot_num_inflections(nodim)=5482       657.908 secs ago
+01:30:11   sensor:m_vacuum(inHg)=10.0033217094017         124.084 secs ago
+01:30:11   sensor:m_water_vx(m/s)=-0.001072536217152      645.912 secs ago
+01:30:12   sensor:m_water_vy(m/s)=-0.000169749106351      645.915 secs ago
+01:30:12   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:30:12   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:30:13   sensor:x_last_wpt_lat(lat)=5142.3              26971.1 secs ago
+01:30:15   sensor:x_last_wpt_lon(lon)=-12822.08           26971.1 secs ago
+01:30:15devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:30:15ABORT HISTORY: total since reset: 0
+01:30:15   Hit Control-R to RESUME the mission, i.e. dive!
+01:30:15   Hit Control-C to END    the mission, i.e. GliderDos
+01:30:15   Hit Control-E to extend surface time by 5 minutes.
+01:30:15   Hit Control-W to get device warning reports.
+01:30:16   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+01:30:16   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+01:30:16   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] texecute <GliderDoo send log files
+01:30:16   Hit ! <GliderDos cmd>  to
+01:30:16<dockserver command="!dockszr -archive *">
+01:30:16not found>*<
+01:30:16[dockzr | dockszr] [?][-v N][-nosmartdir][-f rf | irid][-cd dir][-noremove] [-archive]
+01:30:16  [-d <path1>] <file11> <file12> ... <file1N>
+01:30:16  [[-d <path2> <file21> <file22> ... <file2N>] ... ]
+01:30:16</dockserver>
+01:30:16s cmd>
+01:30:16   Hit Control-T to consci to science computer when comms ready:
+01:30:16[script] state=verifyszrPreResume name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:30:17                                               ... communications ready for consci.
+01:30:17Water Velocity Calculations COMPLETE
+01:30:17[script] state=sendResume name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:30:18Waypoint: (5127.8400,-12830.0000) Range: 21071m, Bearing: 183deg, Age: 7:29h:m
+01:30:18Time until diving is: 175 secs
+01:30:18:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0753 C_FIN:0.0000
+01:30:19:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0637 C_FIN:0.0000
+01:30:19:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0695 C_FIN:0.0000
+01:30:20:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0492 C_FIN:0.0000
+01:31:01Glider maria_997 at surface.
+01:31:02Because:pitch not commanded [behavior surface_4 start_when = 2.0]
+01:31:02MissionName:markitt.mi MissionNum:maria_997-2026-336-3-35 (0122.0035)
+01:31:02Vehicle Name: maria_997
+01:31:03Curr Time: Sat Dec  5 01:30:58 2026 MT:  117071
+01:31:03DR  Location:  5138.421 N -12823.335 E measured    703.341 secs ago
+01:31:04GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+01:31:04GPS Invalid :  5138.623 N -12823.227 E measured    753.352 secs ago
+01:31:05GPS Location:  5138.421 N -12823.335 E measured    703.505 secs ago
+01:31:05   sensor:c_autoballast_state(enum)=5             771.325 secs ago
+01:31:05   sensor:c_climb_bpump(X)=420                    771.329 secs ago
+01:31:06   sensor:c_dive_bpump(X)=-380                    771.332 secs ago
+01:31:06   sensor:c_iridium_current_num(enum)=1           13337.7 secs ago
+01:31:06   sensor:c_wpt_lat(lat)=5127.84                  27032.6 secs ago
+01:31:06   sensor:c_wpt_lon(lon)=-12830                   27032.6 secs ago
+01:31:06   sensor:m_battery(volts)=16.3564789561394        60.404 secs ago
+01:31:07   sensor:m_bms_aft_current(amp)=0.073436           3.408 secs ago
+01:31:07   sensor:m_bms_ebay_current(amp)=0.095938           3.44 secs ago
+01:31:08   sensor:m_bms_pitch_current(amp)=0.064375         3.471 secs ago
+01:31:08   sensor:m_coulomb_amphr(amp-hrs)=12.243642        3.327 secs ago
+01:31:08   sensor:m_coulomb_amphr_total(amp-hrs)=12.798644         3.33 secs ago
+01:31:09   sensor:m_digifin_leakdetect_reading(nodim)=1021        7.568 secs ago
+01:31:09   sensor:m_iridium_attempt_num(nodim)=0          438.928 secs ago
+01:31:10   sensor:m_iridium_signal_strength(nodim)=4       622.45 secs ago
+01:31:10   sensor:m_leakdetect_voltage(volts)=2.49819902319902       60.346 secs ago
+01:31:11   sensor:m_leakdetect_voltage_forward(volts)=2.48965201465201        60.31 secs ago
+01:31:11   sensor:m_leakdetect_voltage_science(volts)=2.49291819291819       60.275 secs ago
+01:31:12   sensor:m_lithium_battery_relative_charge(%)=95.7337853333333        3.358 secs ago
+01:31:14   sensor:m_tot_num_inflections(nodim)=5482       719.437 secs ago
+01:31:14   sensor:m_vacuum(inHg)=10.0009692307692          60.407 secs ago
+01:31:14   sensor:m_water_vx(m/s)=-0.001072536217152       707.44 secs ago
+01:31:15   sensor:m_water_vy(m/s)=-0.000169749106351      707.443 secs ago
+01:31:15   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+01:31:18   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+01:31:18   sensor:x_last_wpt_lat(lat)=5142.3              27032.7 secs ago
+01:31:18   sensor:x_last_wpt_lon(lon)=-12822.08           27032.7 secs ago
+01:31:19devices:(t/m/s) errs:   0/   0/   0 warn:   4/   4/   0 odd:  88/  65/   1
+01:31:19ABORT HISTORY: total since reset: 0
+01:31:19   Hit Control-R to RESUME the mission, i.e. dive!
+01:31:19   Hit Control-C to END    the mission, i.e. GliderDos
+01:31:19   Hit Control-E to extend surface time by 5 minutes.
+01:31:19   Hit Control-W to get device warning reports.
+01:31:19   Hit Control-F to re-read yo, goto_l, surface, sample, drift_ mafiles.
+01:31:19   Hit H <n> <0:1> to Hangup and call back in <n> minutes at 0-primary 1-alternate number.
+01:31:19   Hit S [-f={rf}|{irid] [-num=<n>] [-t=<s>] [filespec ...] to send log files
+01:31:19   Hit ! <GliderDos cmd>  to execute <GliderDos cmd>
+01:31:19   Hit Control-T to consci to science computer when comms ready:
+01:31:19                                               ... communications ready for consci.
+01:31:19Water Velocity Calculations COMPLETE
+01:31:20Waypoint: (5127.8400,-12830.0000) Range: 21071m, Bearing: 183deg, Age: 7:30h:m
+01:31:20Time until diving is: 113 secs
+01:31:20:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0753 C_FIN:0.0000
+01:31:20[script] state=waitForResume name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:31:25:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0695 C_FIN:0.0000
+01:31:26^R117095  1 behavior surface_4: User typed Control-R, resuming
+01:31:26   I heard a Control-R
+01:31:26[script] state=waitForDisconnect name=cproof-sendma-getdata-sendma.xml type=user paused=False
+01:31:26   RESUMING MISSION
+01:31:26117095    01220035.mcg LOG FILE CLOSED
+01:31:30Doing system wide housekeeping.......
+01:31:30report_heap_size(): M_FREE_HEAP=272.3K(278856 bytes)
+01:31:31                    M_MIN_FREE_HEAP=191.6K(196184 bytes)
+01:31:31                    M_SRAM_FREE_HEAP=2301.8K(2357040 bytes)
+01:31:31                    M_SRAM_MIN_FREE_HEAP=2170.7K(2222840 bytes)
+01:31:31Running algorithm to free disk space if required
+01:31:32Not necessary to delete any files at this time
+01:31:32Scanning free space...
+01:31:32Megabytes used      on c: = 105.312500
+01:31:33Megabytes available on c: = 7769.687500
+01:31:33Megabytes used      on w: = 0.021973
+01:31:33Megabytes available on w: = 0.978027
+01:31:33Writing longterm state disk file: c:/state/longterm.sta
+01:31:34   f_ocean_pressure_min(volts) 0.068471
+01:31:34   m_avg_climb_rate(m/s) -0.197516
+01:31:34   m_avg_speed(m/s) 0.391337
+01:31:34   m_avg_upward_inflection_time(sec) 169.810082
+01:31:35   m_battery(volts) 16.353849
+01:31:35   m_coulomb_amphr_total(amp-hrs) 12.801332
+01:31:35   m_iridium_call_num(nodim) 1406.000000
+01:31:35   m_iridium_dialed_num(nodim) 3047.000000
+01:31:35   m_lat(lat) 5138.421200
+01:31:36   m_lon(lon) -12823.334800
+01:31:36   m_pump_effective_num_cycles(nodim) 2741.000000
+01:31:36   m_tot_ballast_pumped_energy(kjoules) 0.000000
+01:31:36   m_tot_horz_dist(km) 4497.231095
+01:31:36   m_tot_num_inflections(nodim) 5482.000000
+01:31:36   m_tot_num_thermal_valve_cmd(nodim) 5979.000000
+01:31:36   m_weight_drop(bool) 0.000000
+01:31:37   s_water_depth_avg(m) 30.000000
+01:31:37   s_water_depth_delta(m) 0.000000
+01:31:37   s_water_depth_wavelength(m) 100.000000
+01:31:37   x_hover_ballast_deep(cc) 0.000000
+01:31:37   x_hover_ballast_shallow(cc) 0.000000
+01:31:38   x_hover_depth_deep(m) 0.000000
+01:31:38   x_hover_depth_shallow(m) 0.000000
+01:31:38   x_last_wpt_lat(lat) 5142.300000
+01:31:39   x_last_wpt_lon(lon) -12822.080000
+01:31:39Housekeeping is done
+01:31:39117106  3 01220036.mcg LOG FILE OPENED
+01:31:39117106    init_gps_input()
+01:31:51[connection] disconnected (connection 362935)
+01:31:51[script] state=sendzrma name=cproof-sendma-getdata-sendma.xml type=user paused=False

@@ -1,0 +1,469 @@
+Connection Event: Carrier Detect found.382.76    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 19:49:00 2026 MT:     382
+DR  Location:  4853.916 N -12509.766 E measured      0.517 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4853.906 N -12509.710 E measured    129.386 secs ago
+GPS Location:  4853.915 N -12509.766 E measured     61.122 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4850.06140010552          1e+308 secs ago
+   sensor:c_wpt_lon(lon)=-12508.212300033          1e+308 secs ago
+   sensor:m_battery(volts)=16.4064433988748         3.741 secs ago
+   sensor:m_bms_aft_current(amp)=0.168436           3.969 secs ago
+   sensor:m_bms_ebay_current(amp)=0.09              4.001 secs ago
+   sensor:m_bms_pitch_current(amp)=0.120938         4.032 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.666252         3.888 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=1.253752        3.892 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023        4.118 secs ago
+   sensor:m_iridium_attempt_num(nodim)=2           40.495 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5       28.377 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49893162393162        3.635 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5        3.599 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        3.563 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=99.5820826666667         3.92 secs ago
+   sensor:m_tot_num_inflections(nodim)=19139       1e+308 secs ago
+   sensor:m_vacuum(inHg)=9.24869025641026           3.747 secs ago
+   sensor:m_water_vx(m/s)=0.030765659295945        67.877 secs ago
+   sensor:m_water_vy(m/s)=-0.014841963583718       67.881 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=0        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+GliderDos N -1 >382.91    No login script found for processing.
+
+GliderDos N -1 >whoru
+Vehicle Name: hal_1002
+GliderDos N -1 >send *.tcd *.scd -num=3
+SCIENCE DATA LOGGING: science IS running
+CONSCI REQUESTED (using IRIDIUM as console)
+ASKING SCIENCE COMPUTER TO SWITCH TO COMMAND MODE via IRIDIUM
+SWITCHING TO SCIENCE COMMAND MODE over IRIDIUM
+Normal operation resumes when:
+    SciDos> QUIT              -or-
+    Lose CD (unplug freewave/hangup iridium) -or-
+    run longer than U_SCI_CMD_MAX_CONSCI_TIME(3600)s
+439.59 10 Neutering the Freewave Console
+SCI: Implicitly limiting total transfer to 1800 secs, representing 180 KB total size
+SCI: Enumerating and selecting files
+About to send 2 files
+Prechecking is not necessary for this invocation
+START
+**B00000000000000
+Starting zModem transfer of 03510000.tcd to/from hal_1002 size is 581
+Total Bytes sent/received: 581
+zModem transfer DONE for file 03510000.tcd
+
+Starting zModem transfer of 03470000.tcd to/from hal_1002 size is 378
+Total Bytes sent/received: 378
+zModem transfer DONE for file 03470000.tcd
+.*
+SCI: Sent 2 file(s):
+03510000.tcd  03470000.tcd
+SCI: SUCCESS
+464.38 16 Freewave console restored
+REVERTING FROM SCIENCE COMMAND MODE
+SCIENCE COMMAND MODE TERMINATED because:
+   Science Program QUIT (cts lowered)
+467.06    GLD: Enumerating and selecting files
+About to send 2 files
+Prechecking is not necessary for this invocation
+selected IRIDIUM
+467.73    save_and_change_sensors()....
+          Changed u_use_ctd_depth_for_flying from 0 to 0
+          Changed c_science_on from 1 to 0
+467.74    save_and_change_sensors()....
+          Changed c_science_printout from 0 to 0
+Waiting for motors idle
+START
+**B00000000000000
+Starting zModem transfer of 03510000.scd to/from hal_1002 size is 751
+Total Bytes sent/received: 751
+zModem transfer DONE for file 03510000.scd
+
+Starting zModem transfer of 03470000.scd to/from hal_1002 size is 578
+Total Bytes sent/received: 578
+zModem transfer DONE for file 03470000.scd
+493.51    restore_sensors()....
+          Restored u_use_ctd_depth_for_flying from 0 to 0
+          Restored c_science_on from 0 to 1
+493.52    restore_sensors()....
+493.52    restore_sensors()....
+          Restored c_science_printout from 0 to 0
+
+SHUFFLING FILES ..
+494.50    GLD: Sent 2 file(s):
+03510000.scd  03470000.scd
+GLD: SUCCESS
+Glider-Science software version match: 10.080000
+Science hardware version is 3.000000
+496.43 17 SCI:PROGLET house_elf begin() called
+496.43    SCI:   house_elf: Version 1.2
+496.46    SCI:PROGLET rbrctd begin() called
+496.49    SCI:PROGLET flbbcd begin() called
+496.49    SCI:   flbbcd: Version 0.0
+496.50    SCI:     flbbcd:  Will be sending following data to glider:
+496.51    SCI:           sci_flbbcd_chlor_units(ug/l)
+496.52    SCI:           sci_flbbcd_bb_units(nodim)
+496.52    SCI:           sci_flbbcd_cdom_units(ppb)
+496.53    SCI:           sci_flbbcd_chlor_sig(nodim)
+496.53    SCI:           sci_flbbcd_bb_sig(nodim)
+496.54    SCI:           sci_flbbcd_cdom_sig(nodim)
+496.54    SCI:           sci_flbbcd_chlor_ref(nodim)
+496.55    SCI:           sci_flbbcd_bb_ref(nodim)
+496.55    SCI:           sci_flbbcd_cdom_ref(nodim)
+496.56    SCI:           sci_flbbcd_therm(nodim)
+496.56    SCI:           sci_flbbcd_timestamp(timestamp)
+496.56    SCI:Bit(0) raise count is now 0.
+496.57    SCI:Bit(0) raise count is now 0.
+496.57    SCI:PROGLET oxy4 begin() called
+496.58    SCI:   oxy4: Version 0.0
+496.58    SCI:     oxy4:  Will be sending following data to glider:
+496.59    SCI:           sci_oxy4_oxygen(um)
+496.59    SCI:           sci_oxy4_saturation(%)
+496.60    SCI:           sci_oxy4_temp(degc)
+496.60    SCI:           sci_oxy4_calphase(deg)
+496.61    SCI:           sci_oxy4_tcphase(deg)
+496.61    SCI:           sci_oxy4_c1rph(deg)
+496.61    SCI:           sci_oxy4_c2rph(deg)
+496.62    SCI:           sci_oxy4_c1amp(mv)
+496.62    SCI:           sci_oxy4_c2amp(mv)
+496.63    SCI:           sci_oxy4_rawtemp(mv)
+496.63    SCI:           sci_oxy4_timestamp(timestamp)
+496.63    SCI:Bit(2) raise count is now 0.
+496.64    SCI:Bit(2) raise count is now 0.
+496.75    SCI:PROGLET house_elf start() called
+496.75    SCI:       house_elf_run(): 0 error(s) in a row. (5 is fatal)
+496.76    SCI:       house_elf_run(): 0 error(s) since house_elf_begin(). (50 is fatal)
+
+GliderDos N -1 >sequence south.mi(5)
+
+Sequencing missions
+load_mission(): Opening Mission file: south.mi for execution 5 times
+Validated SENSOR c_science_all_on_enabled(bool) value 0.000000
+Validated SENSOR u_use_ctd_depth_for_flying(bool) value 0.000000
+Validated SENSOR u_use_current_correction(nodim) value 0.000000
+Validated SENSOR u_low_power_cycle_time(sec) value -1.000000
+Validated SENSOR u_science_low_power(sec) value 60.000000
+Validated SENSOR u_alt_min_depth(m) value 40.000000
+   10:sensor: u_alt_reduced_usage_mode 0  # turning it off as we've been having problems with gliders landing when it is on (on is default), NB this makes u_alt_min_dpeth irrelevant
+  ERROR line    10: No ( found for units
+Validated SENSOR u_dbd_sensor_list_xmit_control(enum) value 2.000000
+Validated SENSOR u_sci_dbd_sensor_list_xmit_control(enum) value 2.000000
+load_mission(): Opening Mission file: lastgasp.mi for execution FOREVER
+Validated SENSOR u_pitch_motor_test_availability(bool) value 0.000000
+1 mission specifiers - sequencing 5 total missions (not counting lastgasp.mi):
+  south.mi(5)   LOAD ERROR
+  lastgasp.mi   
+SEQUENCE ERROR.  Some missions would not load
+
+Command error: LOAD ERROR
+
+GliderDos N -1 >^P
+Parse error: Command not found
+
+GliderDos N -1 >^P
+Parse error: Command not found
+
+GliderDos N -1 >
+GliderDos N -1 >
+GliderDos N -1 >zr
+Choosing console...using IRIDIUM
+721.05 72 save_and_change_sensors()....
+          Changed u_use_ctd_depth_for_flying from 0 to 0
+          Changed c_science_on from 1 to 0
+721.06    save_and_change_sensors()....
+          Changed c_science_printout from 0 to 0
+Waiting for motors idle
+START
+**B01000
+Starting zModem transfer of south.mi to/from hal_1002 size is 3757
+Total Bytes sent/received: 1024
+Total Bytes sent/received: 2048
+Total Bytes sent/received: 3072
+Total Bytes sent/received: 3757
+zModem transfer DONE for file south.mi
+
+<dockserver command="dockzr * -archive">
+sending >south.mi< Sent
+archiving >/var/opt/sfmc-dockserver/stations/dfo/gliders/hal_1002/to-glider/south.mi< as >/var/opt/sfmc-dockserver/stations/dfo/gliders/hal_1002/archive/20261103T195504_south.mi< Successful
+deleting >/var/opt/sfmc-dockserver/stations/dfo/gliders/hal_1002/to-glider/south.mi< Successful
+</dockserver>
+745.68    restore_sensors()....
+          Restored u_use_ctd_depth_for_flying from 0 to 0
+          Restored c_science_on from 0 to 1
+745.68    restore_sensors()....
+745.68    restore_sensors()....
+          Restored c_science_printout from 0 to 0
+
+Done!
+
+GliderDos N -1 >Glider-Science software version match: 10.080000
+Science hardware version is 3.000000
+747.67 73 SCI:PROGLET house_elf begin() called
+747.68    SCI:   house_elf: Version 1.2
+747.73    SCI:PROGLET rbrctd begin() called
+747.73    SCI:PROGLET flbbcd begin() called
+747.74    SCI:   flbbcd: Version 0.0
+747.74    SCI:     flbbcd:  Will be sending following data to glider:
+747.75    SCI:           sci_flbbcd_chlor_units(ug/l)
+747.75    SCI:           sci_flbbcd_bb_units(nodim)
+747.76    SCI:           sci_flbbcd_cdom_units(ppb)
+747.76    SCI:           sci_flbbcd_chlor_sig(nodim)
+747.77    SCI:           sci_flbbcd_bb_sig(nodim)
+747.77    SCI:           sci_flbbcd_cdom_sig(nodim)
+747.78    SCI:           sci_flbbcd_chlor_ref(nodim)
+747.78    SCI:           sci_flbbcd_bb_ref(nodim)
+747.79    SCI:           sci_flbbcd_cdom_ref(nodim)
+747.79    SCI:           sci_flbbcd_therm(nodim)
+747.80    SCI:           sci_flbbcd_timestamp(timestamp)
+747.80    SCI:Bit(0) raise count is now 0.
+747.81    SCI:Bit(0) raise count is now 0.
+747.81    SCI:PROGLET oxy4 begin() called
+747.81    SCI:   oxy4: Version 0.0
+747.82    SCI:     oxy4:  Will be sending following data to glider:
+747.83    SCI:           sci_oxy4_oxygen(um)
+747.83    SCI:           sci_oxy4_saturation(%)
+747.83    SCI:           sci_oxy4_temp(degc)
+747.84    SCI:           sci_oxy4_calphase(deg)
+747.84    SCI:           sci_oxy4_tcphase(deg)
+747.85    SCI:           sci_oxy4_c1rph(deg)
+747.85    SCI:           sci_oxy4_c2rph(deg)
+747.86    SCI:           sci_oxy4_c1amp(mv)
+747.86    SCI:           sci_oxy4_c2amp(mv)
+747.86    SCI:           sci_oxy4_rawtemp(mv)
+747.87    SCI:           sci_oxy4_timestamp(timestamp)
+747.87    SCI:Bit(2) raise count is now 0.
+747.88    SCI:Bit(2) raise count is now 0.
+747.99    SCI:PROGLET house_elf start() called
+748.00    SCI:       house_elf_run(): 0 error(s) in a row. (5 is fatal)
+748.00    SCI:       house_elf_run(): 0 error(s) since house_elf_begin(). (50 is fatal)
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0203 C_FIN:0.0000
+sequence south.mi(5)
+
+Sequencing missions
+load_mission(): Opening Mission file: south.mi for execution 5 times
+Validated SENSOR c_science_all_on_enabled(bool) value 0.000000
+Validated SENSOR u_use_ctd_depth_for_flying(bool) value 0.000000
+Validated SENSOR u_use_current_correction(nodim) value 0.000000
+Validated SENSOR u_low_power_cycle_time(sec) value -1.000000
+Validated SENSOR u_science_low_power(sec) value 60.000000
+Validated SENSOR u_alt_min_depth(m) value 40.000000
+   10:sensor: u_alt_reduced_usage_mode 0  # turning it off as we've been having problems with gliders landing when it is on (on is default), NB this makes u_alt_min_dpeth irrelevant
+  ERROR line    10: No ( found for units
+Validated SENSOR u_dbd_sensor_list_xmit_control(enum) value 2.000000
+Validated SENSOR u_sci_dbd_sensor_list_xmit_control(enum) value 2.000000
+load_mission(): Opening Mission file: lastgasp.mi for execution FOREVER
+Validated SENSOR u_pitch_motor_test_availability(bool) value 0.000000
+1 mission specifiers - sequencing 5 total missions (not counting lastgasp.mi):
+  south.mi(5)   LOAD ERROR
+  lastgasp.mi   
+SEQUENCE ERROR.  Some missions would not load
+
+Command error: LOAD ERROR
+
+GliderDos N -1 >
+Vehicle Name: hal_1002
+806.36 87 GliderDos: No keystroke heard for 0 seconds
+          900 seconds to go before running:SEQUENCE -resume_next
+
+GliderDos N -1 >
+GliderDos N -1 >:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0550 C_FIN:0.0000
+
+GliderDos N -1 >zr
+Choosing console...using IRIDIUM
+974.02 29 save_and_change_sensors()....
+          Changed u_use_ctd_depth_for_flying from 0 to 0
+          Changed c_science_on from 1 to 0
+974.03    save_and_change_sensors()....
+          Changed c_science_printout from 0 to 0
+Waiting for motors idle
+START
+**B0100000027fed4
+Starting zModem transfer of south.mi to/from hal_1002 size is 3763
+Total Bytes sent/received: 1024
+Total Bytes sent/received: 2048
+Total Bytes sent/received: 3072
+Total Bytes sent/received: 3763
+zModem transfer DONE for file south.mi
+
+<dockserver command="dockzr * -archive">
+sending >south.mi< Sent
+archiving >/var/opt/sfmc-dockserver/stations/dfo/gliders/hal_1002/to-glider/south.mi< as >/var/opt/sfmc-dockserver/stations/dfo/gliders/hal_1002/archive/20261103T195922_south.mi< Successful
+deleting >/var/opt/sfmc-dockserver/stations/dfo/gliders/hal_1002/to-glider/south.mi< Successful
+</dockserver>
+  1003    restore_sensors()....
+          Restored u_use_ctd_depth_for_flying from 0 to 0
+          Restored c_science_on from 0 to 1
+  1003    restore_sensors()....
+  1003    restore_sensors()....
+          Restored c_science_printout from 0 to 0
+
+Done!
+
+GliderDos N -1 >Glider-Science software version match: 10.080000
+Science hardware version is 3.000000
+  1005 30 SCI:PROGLET house_elf begin() called
+  1005    SCI:   house_elf: Version 1.2
+  1005    SCI:PROGLET rbrctd begin() called
+  1005    SCI:PROGLET flbbcd begin() called
+  1005    SCI:   flbbcd: Version 0.0
+  1005    SCI:     flbbcd:  Will be sending following data to glider:
+  1005    SCI:           sci_flbbcd_chlor_units(ug/l)
+  1005    SCI:           sci_flbbcd_bb_units(nodim)
+  1005    SCI:           sci_flbbcd_cdom_units(ppb)
+  1005    SCI:           sci_flbbcd_chlor_sig(nodim)
+  1005    SCI:           sci_flbbcd_bb_sig(nodim)
+  1005    SCI:           sci_flbbcd_cdom_sig(nodim)
+  1005    SCI:           sci_flbbcd_chlor_ref(nodim)
+  1005    SCI:           sci_flbbcd_bb_ref(nodim)
+  1005    SCI:           sci_flbbcd_cdom_ref(nodim)
+  1005    SCI:           sci_flbbcd_therm(nodim)
+  1005    SCI:           sci_flbbcd_timestamp(timestamp)
+  1005    SCI:Bit(0) raise count is now 0.
+  1005    SCI:Bit(0) raise count is now 0.
+  1005    SCI:PROGLET oxy4 begin() called
+  1005    SCI:   oxy4: Version 0.0
+  1005    SCI:     oxy4:  Will be sending following data to glider:
+  1005    SCI:           sci_oxy4_oxygen(um)
+  1005    SCI:           sci_oxy4_saturation(%)
+  1005    SCI:           sci_oxy4_temp(degc)
+  1005    SCI:           sci_oxy4_calphase(deg)
+  1005    SCI:           sci_oxy4_tcphase(deg)
+  1005    SCI:           sci_oxy4_c1rph(deg)
+  1005    SCI:           sci_oxy4_c2rph(deg)
+  1005    SCI:           sci_oxy4_c1amp(mv)
+  1005    SCI:           sci_oxy4_c2amp(mv)
+  1005    SCI:           sci_oxy4_rawtemp(mv)
+  1005    SCI:           sci_oxy4_timestamp(timestamp)
+  1005    SCI:Bit(2) raise count is now 0.
+  1005    SCI:Bit(2) raise count is now 0.
+  1005    SCI:PROGLET house_elf start() called
+  1005    SCI:       house_elf_run(): 0 error(s) in a row. (5 is fatal)
+  1005    SCI:       house_elf_run(): 0 error(s) since house_elf_begin(). (50 is fatal)
+sequence south.mi(5)
+
+Sequencing missions
+load_mission(): Opening Mission file: south.mi for execution 5 times
+Validated SENSOR c_science_all_on_enabled(bool) value 0.000000
+Validated SENSOR u_use_ctd_depth_for_flying(bool) value 0.000000
+Validated SENSOR u_use_current_correction(nodim) value 0.000000
+Validated SENSOR u_low_power_cycle_time(sec) value -1.000000
+Validated SENSOR u_science_low_power(sec) value 60.000000
+Validated SENSOR u_alt_min_depth(m) value 40.000000
+Validated SENSOR u_alt_reduced_usage_mode(bool) value 0.000000
+Validated SENSOR u_dbd_sensor_list_xmit_control(enum) value 2.000000
+Validated SENSOR u_sci_dbd_sensor_list_xmit_control(enum) value 2.000000
+load_mission(): Opening Mission file: lastgasp.mi for execution FOREVER
+Validated SENSOR u_pitch_motor_test_availability(bool) value 0.000000
+1 mission specifiers - sequencing 5 total missions (not counting lastgasp.mi):
+  south.mi(5)   
+  lastgasp.mi   
+
+
+
+
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+Vehicle Name: hal_1002
+SEQUENCE: About to run south.mi on try 0
+    You have 120 seconds to type a control-C to terminate the sequence.
+    The control-P character immediately starts the mission.
+    All other characters are ignored.
+^P
+Heard a control-P, starting the sequence
+
+
+
+SEQUENCE: Running south.mi on try 0
+Starting Mission: south.mi
+timestamp: Tue Nov  3 20:00:14 2026
+load_mission(): Opening Mission file: south.mi
+Setting SENSOR c_science_all_on_enabled(bool) value 0.000000
+Setting SENSOR u_use_ctd_depth_for_flying(bool) value 0.000000
+Setting SENSOR u_use_current_correction(nodim) value 0.000000
+Setting SENSOR u_low_power_cycle_time(sec) value -1.000000
+Setting SENSOR u_science_low_power(sec) value 60.000000
+Setting SENSOR u_alt_min_depth(m) value 40.000000
+Setting SENSOR u_alt_reduced_usage_mode(bool) value 0.000000
+Setting SENSOR u_dbd_sensor_list_xmit_control(enum) value 2.000000
+Setting SENSOR u_sci_dbd_sensor_list_xmit_control(enum) value 2.000000
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 20:00:14 2026 MT:    1056
+DR  Location:  4853.916 N -12509.766 E measured      0.076 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4853.906 N -12509.710 E measured    803.455 secs ago
+GPS Location:  4853.915 N -12509.766 E measured     735.19 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4850.06140010552          1e+308 secs ago
+   sensor:c_wpt_lon(lon)=-12508.212300033          1e+308 secs ago
+   sensor:m_battery(volts)=16.4134995754423         0.382 secs ago
+   sensor:m_bms_aft_current(amp)=0.139372           0.569 secs ago
+   sensor:m_bms_ebay_current(amp)=0.064688          0.601 secs ago
+   sensor:m_bms_pitch_current(amp)=0.124374         0.633 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.7275           0.489 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=1.315        0.492 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1022        4.765 secs ago
+   sensor:m_iridium_attempt_num(nodim)=0          649.571 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5      702.445 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.4985347985348        0.276 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5         0.24 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        0.204 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=99.5616666666667        0.521 secs ago
+   sensor:m_tot_num_inflections(nodim)=19139       1e+308 secs ago
+   sensor:m_vacuum(inHg)=9.87873333333333           0.388 secs ago
+   sensor:m_water_vx(m/s)=0.030765659295945       741.945 secs ago
+   sensor:m_water_vy(m/s)=-0.014841963583718      741.949 secs ago
+   sensor:u_alt_min_depth(m)=40                     0.144 secs ago
+   sensor:u_use_current_correction(nodim)=0         0.158 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+start_alldevices()
+
+PARSED iridium_phone_data for datum# 0: ===========
+   predial initialization cmds (from c:/config/iridinit.0):
+      ATE
+      AT+cbst=6,0,1
+      AT+CSQ
+   dial string: ATD00881600005140
+      from sensors:
+         C_IRIDIUM_LEAD_ZEROS
+         C_IRIDIUM_PHONE_NUM
+   Iridium login script (from c:/config/loginexp.0):   empty or non-existent
+
+PARSED iridium_phone_data for datum# 1: ===========
+   predial initialization cmds (from c:/config/iridinit.1):
+      ATE
+      AT+cbst=6,0,1
+      AT+CSQ
+   dial string: ATD0017818711614
+      from sensors:
+         C_IRIDIUM_LEAD_ZEROS_ALT
+         C_IRIDIUM_PHONE_NUM_ALT
+   Iridium login script (from c:/config/loginexp.1):   empty or non-existent
+
+PARSED iridium_phone_data for datum# 2: ===========
+   predial initialization cmds (from c:/config/iridinit.2):
+      ATE
+      AT+cbst=6,0,1
+   dial string: ATD0017818711051
+      from sensors:
+         F_IRIDIUM_LEAD_ZEROS_FACTORY
+         F_IRIDIUM_PHONE_NUM_FACTORY
+   Iridi

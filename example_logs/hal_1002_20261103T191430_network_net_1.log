@@ -1,0 +1,49 @@
+Connection Event: Carrier Detect found.531.57    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 19:14:15 2026 MT:     531
+DR  Location:  4851.135 N -12508.823 E measured    451.421 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4912.737 N -12357.290 E measured     1e+308 secs ago
+GPS Location:  4851.135 N -12508.823 E measured    455.421 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4850.06140010552          1e+308 secs ago
+   sensor:c_wpt_lon(lon)=-12508.212300033          1e+308 secs ago
+   sensor:m_battery(volts)=16.4295576284324          5.45 secs ago
+   sensor:m_bms_aft_current(amp)=0.108126           5.678 secs ago
+   sensor:m_bms_ebay_current(amp)=0.056562           5.71 secs ago
+   sensor:m_bms_pitch_current(amp)=0.100936         5.742 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.356252         5.597 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=0.943752000000003        5.601 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023        0.071 secs ago
+   sensor:m_iridium_attempt_num(nodim)=1           46.025 secs ago
+   sensor:m_iridium_signal_strength(nodim)=2       33.974 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49783272283272        5.346 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5         5.31 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        5.274 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=99.685416         5.63 secs ago
+   sensor:m_tot_num_inflections(nodim)=19139       1e+308 secs ago
+   sensor:m_vacuum(inHg)=9.68333162393163           5.457 secs ago
+   sensor:m_water_vx(m/s)=0                        1e+308 secs ago
+   sensor:m_water_vy(m/s)=0                        1e+308 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=1        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1e+308 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1e+308 secs ago
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+GliderDos N -1 >531.71    No login script found for processing.
+callback 5
+
+I am going to hangup the Iridium!
+I will call you back in 5 minutes
+at the primary number ( 881600005140 )
+
+GliderDos N -1 >548.48 33 disabling Iridium console...

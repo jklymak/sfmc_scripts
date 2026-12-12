@@ -1,0 +1,55 @@
+Connection Event: Carrier Detect found.113.08    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 18:24:47 2026 MT:     113
+DR  Location:  4850.062 N -12508.212 E measured     40.575 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4912.737 N -12357.290 E measured     96.483 secs ago
+GPS Location:  4850.062 N -12508.212 E measured     42.595 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0            1e+308 secs ago
+   sensor:c_wpt_lat(lat)=4850.06140010552          36.555 secs ago
+   sensor:c_wpt_lon(lon)=-12508.212300033          36.559 secs ago
+   sensor:m_battery(volts)=16.4242001518581        43.712 secs ago
+   sensor:m_bms_aft_current(amp)=0.077812           3.931 secs ago
+   sensor:m_bms_ebay_current(amp)=0.07125           3.963 secs ago
+   sensor:m_bms_pitch_current(amp)=0.085            3.995 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.143752          3.85 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=0.731252        3.854 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1020        4.079 secs ago
+   sensor:m_iridium_attempt_num(nodim)=4           36.086 secs ago
+   sensor:m_iridium_signal_strength(nodim)=4       24.077 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49838217338217       35.691 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5       35.656 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5        35.62 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=99.7562493333333        3.883 secs ago
+   sensor:m_tot_num_inflections(nodim)=19139       1e+308 secs ago
+   sensor:m_vacuum(inHg)=9.50390188034188         106.272 secs ago
+   sensor:m_water_vx(m/s)=0                        1e+308 secs ago
+   sensor:m_water_vy(m/s)=0                        1e+308 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=1        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       40.641 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       40.645 secs ago
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+113.23    No login script found for processing.
+
+
+
+
+Glider hal_1002 at surface.
+Because:Hit a waypoint [behavior surface_2 start_when = 8.0]
+MissionName:lastgasp.mi MissionNum:hal_1002-2026-306-0-0 (0348.0000)
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 18:24:51 2026 MT:     117
+DR  Location:  4850.062 N -12508.212 E measured     44.067 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4912.737 N -12357.290 E measured     99.975 secs ago
+GPS Location:  4850.062 N -12508.212 E measured     46.087 secs ago
+   sensor:c_autoballast_state(enum)=0              1

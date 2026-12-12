@@ -1,0 +1,86 @@
+Connection Event: Carrier Detect found.  2048    Iridium console active and ready...
+Vehicle Name: hal_1002
+Curr Time: Tue Nov  3 18:57:04 2026 MT:    2048
+DR  Location:  4850.063 N -12508.212 E measured    581.819 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  4912.737 N -12357.290 E measured     2032.3 secs ago
+GPS Location:  4850.063 N -12508.212 E measured    583.455 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0             46.36 secs ago
+   sensor:c_wpt_lat(lat)=4850.06140010552         1799.31 secs ago
+   sensor:c_wpt_lon(lon)=-12508.212300033         1799.31 secs ago
+   sensor:m_battery(volts)=16.4305019923292         3.709 secs ago
+   sensor:m_bms_aft_current(amp)=0.171876           3.938 secs ago
+   sensor:m_bms_ebay_current(amp)=0.095312           3.97 secs ago
+   sensor:m_bms_pitch_current(amp)=0.14594          4.001 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.273756         3.857 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=0.861256000000001        3.861 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023        0.071 secs ago
+   sensor:m_iridium_attempt_num(nodim)=1           37.843 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5       25.773 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.49810744810745       33.344 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.5       33.309 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.5       33.273 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=99.7129146666667         3.89 secs ago
+   sensor:m_tot_num_inflections(nodim)=19139       1e+308 secs ago
+   sensor:m_vacuum(inHg)=9.66532068376068           3.716 secs ago
+   sensor:m_water_vx(m/s)=0                        1e+308 secs ago
+   sensor:m_water_vy(m/s)=0                        1e+308 secs ago
+   sensor:u_alt_min_depth(m)=40                    1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=1        1e+308 secs ago
+   sensor:x_last_wpt_lat(lat)=4850.06140010552       1803.4 secs ago
+   sensor:x_last_wpt_lon(lon)=-12508.212300033       1803.4 secs ago
+ABORT HISTORY: total since reset: 1
+ABORT HISTORY: last abort cause: MS_ABORT_NO_COMMS_TICKLE
+ABORT HISTORY: last abort details: No comms tickle for 141 hrs
+ABORT HISTORY: last abort time: 2026-11-03T18:20:33
+ABORT HISTORY: last abort segment: hal_1002-2026-300-4-0 (0347.0000)
+ABORT HISTORY: last abort mission: initial.mi
+
+GliderDos N -1 >  2049    No login script found for processing.
+
+GliderDos N -1 >:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0521 C_FIN:0.0000
+consci
+GLD: science IS running
+Choosing console...using IRIDIUM
+CONSCI REQUESTED (using IRIDIUM as console)
+
+GliderDos N -1 >ASKING SCIENCE COMPUTER TO SWITCH TO COMMAND MODE via IRIDIUM
+SWITCHING TO SCIENCE COMMAND MODE over IRIDIUM
+Normal operation resumes when:
+    SciDos> QUIT              -or-
+    Lose CD (unplug freewave/hangup iridium) -or-
+    run longer than U_SCI_CMD_MAX_CONSCI_TIME(3600)s
+  2083 88 Neutering the Freewave Console
+
+SciDos>zs -f irid /config/proglets.dat
+About to send 1 files
+Prechecking 1 files: hit control-C to abort
+
+total_size of prechecked files = 2357 bytes
+START
+**B00000000000000
+Starting zModem transfer of proglets.dat to/from hal_1002 size is 2357
+Total Bytes sent/received: 1024
+Total Bytes sent/received: 2048
+Total Bytes sent/received: 2357
+zModem transfer DONE for file proglets.dat
+*B0800000000022d
+Parse error: Command not found
+
+SciDos>**B0800000000022d
+Parse error: Command not found
+
+SciDos>quit
+Parse error: Command not found
+
+SciDos>
+GliderDos N -1 >
+GliderDos N -1 >
+GliderDos N -1 >:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0347 C_FIN:0.0000
+
+GliderDos N -1 >:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0695 C_FIN:0.0000
+
+GliderDos N -1 >:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0550 C_FIN:0.0000

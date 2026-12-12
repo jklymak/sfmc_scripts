@@ -1,0 +1,11 @@
+/home/cproof/cproofutils/cproofutils/plotcalvertmap.py:9: UserWarning: The seawater library is deprecated! Please use gsw instead.
+  import seawater
+2026-12-04 22:30:49,095 - INFO - Glider dfo-hal1002 and mission: dfo-hal1002-20261103
+2026-12-04 22:30:49,096 - INFO - Processing dfo-hal1002 dfo-hal1002-20261103 starting at 2026-11-02 00:00:00
+rsync: [sender] link_stat "/home/cproof/processing/slocum_dockserver/hal_1002/from-glider/*.cac" failed: No such file or directory (2)
+rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1381) [sender=3.2.8]
+rm: cannot remove './realtime_raw//02640137*': No such file or directory
+rm: cannot remove './realtime_raw//02640152*': No such file or directory
+rm: cannot remove './realtime_raw//02640154*': No such file or directory
+rm: cannot remove './realtime_raw//0264015*': No such file or directory
+2026-12-04 22:30:49,429 - INFO - L0-timeseries/dfo-hal1002-20261103.nc newer than any files in ./realtime_raw/; not doing any further processing
